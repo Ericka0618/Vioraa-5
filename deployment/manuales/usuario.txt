@@ -1,0 +1,169 @@
+#inicio|Primeros pasos
+Conocer los servicios de VIORA y preparar el acceso.
+Navegador → pantalla de inicio de sesión de VIORA.
+Conexión a Internet, navegador actualizado y una cuenta con suscripción vigente para acceder al catálogo.
+VIORA reúne el catálogo inmobiliario y los trámites de tu propiedad en un solo sitio.
+Usa Propiedades disponibles para explorar y Administrar solicitudes para ver cómo avanza un trámite.
+Con un contrato asociado podrás consultar la propiedad, consultar documentos y enviar incidencias desde tu cuenta.
+Identificas qué pantalla abre cada servicio y qué necesitas para usarlo.
+Si aún no tienes cuenta, utiliza el registro. Si el pago de la suscripción está pendiente, el inicio de sesión te lleva a la activación.
+#acceso|Iniciar sesión
+Entrar con tu cuenta de cliente.
+Inicio de VIORA → Iniciar sesión.
+Tener usuario y contraseña. Para el catálogo necesitas una cuenta activa.
+Escribe tu nombre de usuario en el campo 1 de la captura y tu contraseña en el campo 2.
+Presiona Iniciar sesión, señalado con el número 3. Si tu cuenta está activa, verás Propiedades disponibles.
+Si se abre Activa tu cuenta, completa o reanuda la suscripción con el mismo usuario.
+Puedes ver el menú de cliente y las propiedades disponibles.
+Si aparece un error, revisa las mayúsculas, los espacios y el nombre de usuario. Si olvidaste la contraseña, contacta a la administración para recuperar el acceso. La pantalla muestra «¿Olvidaste tu contraseña?», pero ese enlace no ejecuta una recuperación. Contacta a la administración.
+@acceso|1. Usuario. 2. Contraseña. 3. Botón de inicio de sesión.
+@error-acceso|Mensaje real obtenido al introducir credenciales incorrectas en el entorno de pruebas.
+#registro|Crear una cuenta de cliente
+Completar el formulario de registro una sola vez.
+Inicio de sesión → enlace de registro.
+Tener cédula, teléfono, correo y dirección. Todos los campos del formulario y la aceptación de términos son obligatorios.
+Escribe tus nombres y apellidos como aparecen en tu identificación.
+Introduce la cédula con el formato 000-0000000-0 y el teléfono con el formato 000-000-0000. Usa un correo válido y escribe tu dirección.
+Elige un nombre de usuario de hasta 50 caracteres. Crea una contraseña de al menos ocho caracteres y repítela en Confirmar contraseña.
+Revisa y acepta los términos. Pulsa el botón de registro del formulario.
+Aparece Activa tu cuenta con la confirmación de que se completó el registro. El catálogo se habilita después de verificar la suscripción.
+Si el correo, la cédula o el usuario ya están asociados a una cuenta, revisa los datos o solicita ayuda. Si las contraseñas difieren, vuelve a escribirlas en ambos campos.
+@registro|Formulario real de registro. Los recuadros ubican Nombres, Correo electrónico, Nombre de usuario y el botón de envío.
+@registro-confirmado|Confirmación real del registro en pruebas. VIORA muestra el plan y solicita activar la suscripción.
+#paypal|Activar la suscripción
+Solicitar el acceso al catálogo mediante el plan mensual.
+Después del registro o Inicio de sesión → Activa tu cuenta.
+Registro completado y PayPal habilitado en el entorno. Para una demostración utiliza una cuenta compradora de Sandbox.
+Revisa el nombre del plan, el importe de US$10.00 al mes mostrado en VIORA y el texto de renovación automática.
+Si se muestra el botón de PayPal, ábrelo y revisa el plan en PayPal antes de aprobar. Vuelve a VIORA y espera el resultado de la verificación.
+Cuando VIORA valida la suscripción, entra a Propiedades disponibles. Si cerraste el navegador, vuelve a iniciar sesión con el mismo usuario.
+El catálogo se abre después de que VIORA confirme el acceso asociado a la suscripción.
+Si PayPal rechaza o cancela el paso, revisa el estado en PayPal. Ante un pago pendiente o ya debitado, conserva la referencia y consulta a administración antes de repetir el pago. En la captura local solo se verificó el registro y el acceso al plan.
+@registro-confirmado|Vista de activación del entorno local. La pantalla identifica el plan y el importe, sin confirmar un pago.
+#catalogo|Explorar el catálogo
+Encontrar inmuebles y comparar opciones de alquiler y venta.
+Propiedades → Propiedades disponibles.
+Cuenta activa con acceso habilitado.
+Busca por datos de la propiedad usando la barra de búsqueda. Selecciona Alquiler o Venta y el condominio si deseas acotar los resultados.
+Ordena por más recientes, menor precio o mayor precio.
+Abre la ficha desde la tarjeta. Revisa ubicación, tamaño, habitaciones, baños, precio y descripción cuando estén informados.
+Identificas una propiedad disponible y la operación que quieres solicitar.
+Si la búsqueda queda vacía, borra el texto y restaura los filtros. Una propiedad ocupada o retirada puede desaparecer del catálogo.
+@catalogo|Vista real de Propiedades disponibles en la cuenta de pruebas.
+@ficha|Ficha real de un inmueble ficticio con precio y acciones.
+#solicitar|Solicitar un alquiler, compra o visita
+Enviar un trámite para un inmueble disponible.
+Propiedades disponibles → tarjeta o ficha de propiedad → acción de alquiler, compra o visita.
+Cuenta activa y una propiedad que ofrezca la operación.
+Abre la ficha y confirma el inmueble y su precio. Elige la acción correspondiente a tu objetivo.
+Si solicitas una visita, completa la fecha y hora disponibles. Usa Observaciones para incluir detalles de coordinación si son necesarios.
+Revisa el formulario, confirma el envío y abre Administrar solicitudes para seguir la solicitud de compra o alquiler.
+La solicitud enviada queda visible para revisión de la administración. La visita se coordina por su flujo separado.
+Si el inmueble dejó de estar disponible o ya tienes un trámite vigente, revisa tus solicitudes antes de volver a intentar.
+@visita-formulario|Formulario de visita. 1. Fecha. 2. Hora. 3. Enviar.
+@alquiler-formulario|Formulario real de alquiler. 1. Observaciones. 2. Enviar.
+@solicitud-enviada|Solicitud de alquiler enviada y visible en el historial del cliente de prueba.
+#solicitudes|Consultar el estado de una solicitud
+Saber si tu solicitud requiere seguimiento.
+Propiedades → Administrar solicitudes.
+Haber enviado una solicitud de alquiler o compra.
+Identifica la fila por propiedad y operación. Revisa la fecha y el estado que aparecen en la lista.
+Pendiente indica que se recibió. En revisión indica que la administración está evaluándola. Rechazada indica que el trámite no fue aceptado.
+Si figura Aprobada, abre Administrar mi propiedad y comprueba que aparezca el inmueble. Coordina con administración la firma y entrega del contrato.
+Conoces el estado actual sin reenviar la misma solicitud.
+Si figura aprobada pero falta el documento, consulta a administración indicando el inmueble y la fecha de la solicitud.
+@solicitudes|Lista de solicitudes de la cuenta de pruebas. El historial aparece cuando hay solicitudes vinculadas.
+#propiedad|Consultar la propiedad y el contrato
+Ver la propiedad aprobada y guardar su contrato.
+Propiedades → Administrar mi propiedad.
+Tener una propiedad aprobada. Para visualizar el PDF necesitas que esté cargado y que administración te facilite el enlace.
+Identifica el edificio y apartamento de la tarjeta. Revisa los detalles de la propiedad y el tipo de operación.
+Solicita a la administración el enlace al PDF del contrato firmado. Ábrelo con tu sesión iniciada y utiliza el botón de descarga del visor del navegador para guardar tu copia.
+Consulta los importes de alquiler y mantenimiento cuando la tarjeta los muestre. Abre Mis Facturas para comprobar si hay un saldo emitido.
+Puedes identificar tu inmueble, consultar sus importes y guardar el contrato disponible.
+Si falta el contrato, verifica que estés en la cuenta a la que se asignó la propiedad y pide a la administración que confirme el documento.
+@propiedad|Pantalla de propiedades aprobadas en VIORA, con datos e importes cuando están informados.
+#pagos|Revisar un saldo de la propiedad
+Identificar qué importe queda por pagar y cómo confirmar su registro.
+Administrar mi propiedad → información de pagos o Mis Facturas → factura correspondiente.
+Contar con una factura emitida y acceso a la cuenta del titular.
+Comprueba el período y distingue alquiler, mantenimiento y otros conceptos en el detalle.
+Revisa el saldo actual frente al total facturado y conserva el número de documento.
+Si tienes un saldo pendiente, confirma con administración el medio de pago habilitado para la propiedad y vuelve a consultar la factura tras el registro.
+Puedes comprobar si el pago ya figura y si queda un saldo.
+La suscripción de PayPal habilita el catálogo. Para diferencias entre el pago de una propiedad y lo que aparece en la factura, facilita el número de factura y el comprobante a administración.
+@facturas|Mis Facturas muestra los importes y estados que sirven para verificar saldos.
+#reparacion|Reportar una avería
+Solicitar una reparación de la propiedad asignada.
+Propiedades → Solicitar una reparación.
+Tener un inmueble elegible vinculado con tu cuenta.
+Selecciona la propiedad. Escribe la ubicación exacta del daño y escoge la prioridad según el problema.
+Describe qué ocurre, desde cuándo y en qué circunstancias. Incluye la información necesaria para localizar la avería.
+Envía el formulario. En la misma pantalla, consulta el listado para comprobar que aparezca el reporte y para seguir cambios de estado.
+La avería queda registrada para seguimiento de la administración.
+Si no aparece la propiedad, verifica el contrato con administración. El formulario revisado recibe una descripción escrita. Acuerda con administración otro canal si necesitas compartir evidencias.
+@reparacion-formulario|Formulario real con propiedad, descripción y botón de envío.
+@reparacion-enviada|Solicitud de reparación registrada y visible en el historial.
+#facturas|Buscar facturas y leer su estado
+Encontrar un documento y entender su saldo.
+Propiedades → Mis Facturas.
+Tener una cuenta activa y facturas emitidas a tu nombre.
+Usa las fechas o el período para localizar la factura. Ajusta el estado y los demás filtros visibles si hay demasiados resultados.
+Compara total, importe pagado y saldo. Una factura pagada tiene su importe cubierto. Una pendiente tiene saldo. Revisa la fecha de vencimiento y los indicadores de atraso.
+Abre el detalle de la factura correcta para revisar sus conceptos y pagos.
+Identificas la factura del período y el importe que queda por pagar.
+Si no hay resultados, amplía las fechas y limpia los filtros. Una factura de otra cuenta no aparecerá en tu lista.
+@facturas|Vista real de Mis Facturas con los filtros y el área de resultados.
+#documentos|Visualizar una factura y su comprobante
+Guardar los documentos disponibles de una factura propia.
+Mis Facturas → detalle de la factura.
+Tener una factura visible en la cuenta.
+Abre la factura por su número y confirma el período, inmueble y conceptos.
+Usa la acción que abre el PDF o la descarga cuando se muestre. Si ves el PDF en el navegador, utiliza su botón de guardar una copia.
+Revisa la sección fiscal si la factura tiene un comprobante asociado. La disponibilidad depende del procesamiento fiscal y de la configuración del emisor.
+Puedes guardar una copia de la factura y consultar la información fiscal disponible.
+Si no aparece el comprobante o está pendiente, confirma su estado con administración antes de usar los datos para un trámite.
+@factura-detalle|Detalle de una factura de pruebas. Los controles permiten visualizar e imprimir el PDF o descargarlo.
+#asistente|Consultar al asistente virtual
+Orientarte en el sistema y consultar información que tu cuenta puede ver.
+Botón flotante Asistente IA → ventana de conversación.
+Tener acceso a VIORA y al servicio de IA configurado.
+Abre el asistente. Escribe una pregunta concreta en el campo 1 y presiona Enviar en el botón 2.
+Prueba «¿Dónde veo mis facturas?», «¿Cómo consulto mis solicitudes?» o «Muéstrame propiedades disponibles». Incluye el período o inmueble si ayuda a localizar el trámite.
+Comprueba importes y estados en la pantalla correspondiente. Si el asistente pide confirmar una acción, lee los datos y confirma solo si coinciden.
+Obtienes orientación o una consulta limitada a lo que permite tu cuenta.
+Si el asistente no responde o la respuesta es ambigua, usa el menú para consultar el dato directamente. Evita escribir contraseñas o información de tarjetas.
+@asistente|Ventana real del asistente. 1. Cuadro de mensaje. 2. Enviar.
+@gemini-solicitud|Respuesta real de Gemini a una pregunta sobre solicitudes. Comprueba las opciones en el catálogo.
+@gemini-facturas|Respuesta real que omite el acceso a Mis Facturas. Para abrir tus documentos usa Mis Facturas, tal como se indica en el procedimiento de facturas.
+#configuracion|Consultar ayuda, gestionar acceso y cerrar sesión
+Abrir este manual y proteger tu cuenta al terminar.
+Configuración → Manuales y ayuda. Menú lateral → Cerrar sesión.
+Tener una sesión iniciada para consultar el manual.
+Abre Configuración y pulsa Manuales y ayuda. Selecciona Consultar manual y escribe una función, por ejemplo «facturas», en el buscador.
+Selecciona Visualizar PDF para abrir el visor integrado, Descargar PDF para guardar el archivo o Imprimir para abrir la versión de impresión.
+Si necesitas corregir datos personales o acceder con otra contraseña, comunícate con administración. El menú del cliente revisado no incluye un formulario de perfil ni un cambio de contraseña.
+Al terminar, pulsa Cerrar sesión en el menú lateral y verifica que se muestre la pantalla de acceso.
+Puedes consultar la ayuda y abandonar la sesión de forma explícita.
+Si la sesión vence mientras consultas el manual, vuelve a iniciar sesión y abre Configuración otra vez.
+#preguntas|Preguntas frecuentes y resolución de problemas
+Resolver los problemas más comunes de acceso y seguimiento.
+Inicio de sesión, Mis Facturas, Administrar solicitudes o Solicitar una reparación, según el caso.
+Identificar la cuenta y el trámite, sin compartir contraseñas.
+¿Por qué vuelvo a Activa tu cuenta? VIORA aún no confirma una suscripción vigente. Comprueba su estado y vuelve a entrar con el mismo usuario.
+¿Por qué falta una propiedad? Borra filtros y comprueba si la propiedad continúa disponible.
+¿Dónde encuentro mi contrato? Solicita a administración el enlace del PDF. Administrar mi propiedad muestra el inmueble y los importes disponibles.
+¿Por qué no se actualiza mi saldo? Abre la factura del período y compara los pagos registrados. Facilita el comprobante a administración si falta alguno.
+¿Cómo sigo una reparación? Vuelve a Solicitar una reparación y lee el estado en el historial.
+Identificas qué dato verificar y dónde encontrarlo.
+Cuando contactes a administración, incluye la pantalla, fecha y número de documento si existe. Usa datos de prueba en demostraciones.
+#glosario|Glosario y cierre
+Distinguir los términos que aparecen en las pantallas y documentos.
+Manuales y ayuda → Manual de usuario → Glosario y cierre.
+Conocer el trámite que estás realizando.
+Suscripción es el plan de acceso al catálogo. Contrato es el documento asociado a una propiedad y una operación.
+Período es el mes u otro intervalo facturado. Saldo es lo que queda por pagar.
+Comprobante fiscal electrónico, o e-CF, es el documento fiscal vinculado a una factura cuando está habilitado y emitido.
+Usa VIORA para comprobar el estado de cada trámite y conserva los PDF de tus documentos cuando estén disponibles.
+Puedes retomar un trámite desde su pantalla y entender las etiquetas principales.
+Si un dato difiere entre el PDF y la pantalla, revisa las fechas y confirma el documento vigente con administración.

@@ -65,3 +65,4 @@ deployment/*_backup/
 Viora/uploads/**
 gha-creds-*.json
 .env*
+deployment/manuales/

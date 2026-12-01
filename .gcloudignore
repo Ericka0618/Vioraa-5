@@ -16,3 +16,4 @@ deployment/*.sql
 **/*.bak
 **/*.backup
 gha-creds-*.json
+deployment/manuales/

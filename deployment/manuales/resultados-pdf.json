@@ -1,0 +1,18 @@
+[
+  {
+    "archivo": "Manual_de_Administrador_VIORA.pdf",
+    "paginas": 91,
+    "enlaces_indice": 67,
+    "destinos_distintos": 62,
+    "formato": "A4 vertical",
+    "numeracion_en_todas_las_paginas": true
+  },
+  {
+    "archivo": "Manual_de_Usuario_VIORA.pdf",
+    "paginas": 27,
+    "enlaces_indice": 16,
+    "destinos_distintos": 16,
+    "formato": "A4 vertical",
+    "numeracion_en_todas_las_paginas": true
+  }
+]

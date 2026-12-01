@@ -56,7 +56,8 @@ $paginasCobros = [
 $paginasConfiguracion = [
     'usuarios.php',
     'roles.php',
-    'auditoria.php'
+    'auditoria.php',
+    'manuales.php'
 ];
 
 ?>
@@ -258,6 +259,10 @@ $paginasConfiguracion = [
                     Roles
                 </a>
 
+                <a href="../configuracion/manuales.php"
+                   class="menu__enlace <?= $paginaActual === 'manuales.php' ? 'activo' : '' ?>">
+                    Manuales y ayuda
+                </a>
             </nav>
         </details>
 
@@ -307,6 +312,21 @@ $paginasConfiguracion = [
             <span class="menu__icono">🔧</span>
             <span>Solicitar una reparación</span>
         </a>
+
+        <div class="menu__grupo-titulo">CONFIGURACIÓN</div>
+        <details class="desplegable_bar" <?= $paginaActual === 'manuales.php' ? 'open' : '' ?>>
+            <summary class="desplegable_bar__resumen">
+                <span class="menu__icono">⚙</span>
+                <span class="desplegable_bar__titulo">Configuración</span>
+                <span class="desplegable_bar__flecha">▾</span>
+            </summary>
+            <nav class="desplegable_bar__lista">
+                <a href="../configuracion/manuales.php"
+                   class="menu__enlace <?= $paginaActual === 'manuales.php' ? 'activo' : '' ?>">
+                    Manuales y ayuda
+                </a>
+            </nav>
+        </details>
 
     <?php endif; ?>
 

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>{{titulo}} | VIORA</title>
+<style>
+:root { color: #17382d; font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; line-height: 1.36; }
+body { margin: 0; }
+h1, h2, h3 { margin: 0 0 10px; line-height: 1.15; color: #0f382b; }
+h1 { font-size: 34pt; }
+h2 { font-size: 22pt; }
+h3 { font-size: 13pt; margin-top: 16px; }
+p { margin: 0 0 10px; }
+.cover { break-after: page; min-height: 232mm; box-sizing: border-box; border-top: 14px solid #0f382b; border-bottom: 1px solid #aed2c2; padding: 21mm 10mm 14mm; }
+.cover .marca { font-size: 20pt; font-weight: 800; letter-spacing: 5px; margin-bottom: 5mm; }
+.cover img { width: 45mm; border-radius: 8px; }
+.cover h1 { margin: 12mm 0 5mm; }
+.cover .system { font-size: 17pt; margin-bottom: 12mm; }
+.cover .metadata { color: #415f53; }
+.contents { break-after: page; }
+.contents ol { column-count: 2; column-gap: 12mm; padding-inline-start: 7mm; }
+.contents li { break-inside: avoid; margin-bottom: 6px; }
+a { color: #185743; text-decoration: none; }
+.procedure { break-before: page; }
+.procedure + .procedure { margin: 0; }
+.kicker { color: #306e55; margin-bottom: 8px; }
+.context { margin: 0 0 14px; padding: 9px 12px; background: #eaf6f0; border-left: 3px solid #185743; border-radius: 4px; }
+.context p:last-child { margin-bottom: 0; }
+ol.steps { padding-inline-start: 6mm; }
+.steps li { margin-bottom: 5px; break-inside: avoid; }
+figure { break-inside: avoid; margin: 8px 0 12px; text-align: center; }
+figure img { display: block; width: auto; height: auto; max-width: 100%; max-height: 106mm; margin: auto; border: 1px solid #d5e4dd; }
+figure.tall img { max-height: 142mm; }
+.procedure[id^="reporte-"] figure img { max-height: 121mm; }
+.procedure[id^="reporte-"] figure { margin-block: 8px; }
+figcaption { font-size: 9pt; color: #36564a; margin-top: 5px; text-align: left; }
+.procedure-end { break-inside: avoid; }
+.result { break-inside: avoid; padding-top: 5px; }
+</style>
+</head>
+<body>
+<section class="cover">
+    <p class="marca">VIORA</p>
+    <img src="{{logo}}" alt="Imagen de marca utilizada en el acceso de VIORA">
+    <h1>{{titulo}}</h1>
+    <p class="system">VIORA · Administración de condominios y propiedades</p>
+    <p>{{descripcion}}</p>
+    <p class="metadata">Versión {{version}} · {{fecha_visible}}</p>
+    <h3>Objetivo y alcance</h3>
+    <p>{{alcance}}</p>
+    <h3>Requisitos de acceso</h3>
+    <p>{{acceso}}</p>
+</section>
+<nav class="contents" aria-label="Índice interactivo">
+    <h2>Índice</h2>
+    <p>Selecciona un procedimiento para abrirlo.</p>
+    <ol>{{indice}}</ol>
+</nav>
+{{capitulos}}
+</body>
+</html>

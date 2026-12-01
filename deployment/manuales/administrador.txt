@@ -1,0 +1,355 @@
+#inicio|Acceso administrativo y panel general
+Entrar al panel y reconocer el alcance de cada grupo del menú.
+Inicio de VIORA → Iniciar sesión → Panel general.
+Cuenta administrativa activa y rol asignado.
+Introduce tu usuario y contraseña en la pantalla de acceso. Tras iniciar sesión comprueba que aparezca Panel general.
+Revisa las tarjetas del panel y abre el módulo correspondiente para ampliar el dato. Consulta Reportes para indicadores analíticos con filtros.
+En Registrar están los registros base. En Operaciones se procesan inmuebles, solicitudes, contratos, visitas, reparaciones y facturas. En Clientes y cobros se consultan saldos y pagos. En Configuración se administran accesos, auditoría y ayuda.
+Una cuenta administrativa ve ambos manuales. Una cuenta cliente ve el manual de usuario y los trámites vinculados a su cuenta.
+El menú y el panel corresponden al rol otorgado.
+Si aparece el catálogo del cliente o se deniega la entrada, revisa la cuenta y su rol con otro administrador autorizado.
+@panel|Panel general de una cuenta administrativa de pruebas.
+#condominios|Registrar y mantener condominios
+Crear el registro al que se vinculan los edificios.
+Registrar → Condominios.
+Tener nombre y dirección del condominio.
+Abre Añadir condominio. Escribe Nombre y Dirección, que son obligatorios. Completa Ciudad y Provincia según la ubicación.
+Escoge el Estado del condominio, marca si está Disponible en el sistema y añade una Descripción que ayude a identificarlo.
+Guarda y localiza el registro en la lista o con la búsqueda. Usa Editar para corregir los datos y la disponibilidad. Revisa la acción de baja de la fila antes de confirmar.
+El condominio guardado aparece en el listado y, cuando es elegible, en el selector de Edificios.
+Si se rechaza el guardado, revisa campos obligatorios, duplicados y dependencias antes de cambiar la disponibilidad.
+@condominios|Lista de condominios y punto de acceso al alta.
+@condominios-formulario|Formulario de condominio, con recuadros de entrada y guardado.
+@condominio-validacion|Validación real de nombre vacío después de eliminar los espacios.
+@condominio-guardado|Resultado real del guardado de un condominio ficticio en el listado.
+@condominio-editar|Edición. 1. Modifica la descripción. 2. Guarda los cambios.
+@condominio-desactivar|Desactivación. 1. Elige No en Disponible en el sistema. 2. Guarda.
+@condominio-activar|Reactivación. 1. Vuelve a elegir Sí. 2. Guarda y comprueba el listado.
+#edificios|Vincular edificios
+Registrar una torre o edificio como parte de un condominio.
+Registrar → Edificios.
+Tener disponible el condominio padre.
+Abre el alta y selecciona Condominio. Escribe Nombre del edificio y, si está informado, Cantidad de pisos.
+Selecciona el Estado del edificio y si está Disponible en el sistema. Guarda.
+Localiza el edificio por su nombre o condominio en la lista. Abre Editar para corregir los datos y comprueba la relación antes de cambiar la disponibilidad o confirmar una baja.
+El edificio queda identificado por su nombre y condominio y puede asociarse a apartamentos.
+Si falta un condominio en el selector, revisa su registro. Si el sistema rechaza la baja, revisa los apartamentos dependientes.
+@edificios|Listado y alta de edificios.
+@edificios-formulario|Formulario de edificio con su selector de condominio.
+#apartamentos|Registrar un apartamento
+Completar la ubicación y características del inmueble.
+Registrar → Apartamentos → Añadir Apartamento.
+Edificio previamente registrado.
+Selecciona Edificio y Número de apartamento. Registra Piso, Habitaciones, Baños y Metros cuadrados según los datos del inmueble.
+Selecciona Alquiler, Venta o Alquiler y venta en Tipo de operación. Completa los precios en RD$ que correspondan.
+Configura Estado, Activo en el sistema y Disponible para publicar. Añade Descripción y una Fotografía principal JPG, PNG o WEBP de hasta 5 MB.
+Guarda, verifica el registro en la lista y usa Editar para corregirlo. Antes de confirmar una baja revisa contratos y solicitudes relacionados.
+El inmueble queda vinculado al edificio y, por él, al condominio.
+Si el archivo es rechazado, verifica formato y tamaño. Si el precio no se acepta, revisa la operación seleccionada y el importe requerido.
+@apartamentos|Lista de apartamentos con el acceso al alta.
+@apartamentos-formulario|Campos reales del inmueble, publicación y fotografía.
+#publicar|Publicar y retirar propiedades del catálogo
+Controlar la disponibilidad comercial sin perder el registro del inmueble.
+Registrar → Apartamentos y Operaciones → Propiedades Disponibles.
+Apartamento registrado y operación con importe configurado.
+Abre la edición del apartamento. Revisa la fotografía y la descripción, la operación y los importes visibles.
+Para aparecer en el catálogo el inmueble debe reunir las condiciones de disponibilidad. Comprueba Estado, Activo en el sistema y Disponible para publicar.
+Abre Propiedades Disponibles, elimina filtros y verifica la ficha. Si se ocupó o vendió, revisa el contrato y el estado antes de volver a ofrecerlo.
+La ficha refleja la disponibilidad comercial y los importes de su operación.
+Si no aparece pese a los filtros, verifica las marcas de publicación, las relaciones activas y si existe una aprobación que excluye el inmueble.
+@catalogo-admin|Catálogo desde el menú administrativo.
+#clientes|Registrar personas y clientes
+Crear o actualizar una ficha de contacto reutilizable en trámites.
+Registrar → Clientes.
+Tener los datos del titular.
+Pulsa Añadir cliente. Escribe Nombres y Apellidos. Introduce Cédula, Correo, Teléfono y Dirección cuando proceda.
+Revisa el indicador Activo y guarda. Usa la búsqueda del listado para verificar que aparezca el registro.
+Abre Editar si hay datos desactualizados. Comprueba si la persona tiene contratos o facturas antes de cambiar su estado o confirmar la baja desde el listado.
+La ficha queda disponible para vincularla a una cuenta o a una operación.
+Si los datos se duplican o hay dependencias, localiza la ficha existente y corrígela desde Editar. El mantenimiento de Clientes utiliza las fichas de persona.
+@clientes|Lista administrativa de personas y clientes.
+@clientes-formulario|Formulario de identidad, contacto y estado del cliente.
+#usuarios|Administrar cuentas y credenciales
+Crear, actualizar o desactivar el acceso de una persona.
+Configuración → Usuarios.
+Cuenta administrativa con acceso vigente y rol disponible.
+Abre el alta. Completa Nombre visible, Usuario y Contraseña. Elige Rol y una Persona si la cuenta se vincula a una ficha.
+Revisa el indicador Activo y guarda. Busca la cuenta en el listado y comprueba el usuario y rol seleccionados.
+Para cambiar una contraseña desde Editar, sigue la ayuda del campo. Deja el campo vacío si solo corriges nombre o vinculación. Para retirar acceso revisa la opción de estado antes de confirmar.
+La cuenta queda registrada con su rol y estado.
+Si se rechaza el alta, confirma que el nombre de usuario no esté en uso. Si un cliente activo no puede entrar, revisa además su estado de suscripción.
+@usuarios|Listado y controles de administración de cuentas.
+@usuarios-formulario|Formulario de usuario con el campo de contraseña cubierto.
+#roles|Mantener el catálogo de roles
+Gestionar las etiquetas de rol disponibles para las cuentas.
+Configuración → Roles.
+Cuenta administrativa y revisión previa de las cuentas asociadas.
+Abre el alta. Completa Nombre y Descripción y selecciona Activo.
+Guarda, localiza el registro y usa Editar para actualizarlo. Revisa usuarios dependientes antes de confirmar una baja o desactivación.
+Verifica cómo entra una cuenta de prueba con los roles que usa la aplicación. Los permisos efectivos del menú y los módulos dependen de las comprobaciones de rol implementadas.
+El rol registrado aparece según su estado en las opciones de administración de usuarios.
+Si un rol tiene usuarios asociados, revisa las dependencias. Crear un nombre nuevo no concede de forma automática permisos administrativos.
+@roles|Catálogo de roles.
+@roles-formulario|Formulario de nombre, descripción y estado.
+#solicitudes|Revisar solicitudes recibidas
+Identificar el cliente, el inmueble y el estado de cada solicitud.
+Operaciones → Solicitud Comprar/Rentar.
+Solicitud existente y cuenta administrativa.
+Filtra la lista por estado o busca el caso. Abre el detalle de la fila que coincide con el cliente y la propiedad.
+Lee la operación solicitada y verifica la disponibilidad del inmueble. Conserva En revisión si sigue pendiente la evaluación.
+Elige el estado correspondiente en el detalle y guarda. Reabre la fila y comprueba el resultado.
+La solicitud queda con el estado guardado.
+Si detectas otra solicitud o contrato para el mismo inmueble, revisa el caso antes de aprobar.
+@solicitudes|Lista administrativa de solicitudes.
+#aprobar|Aprobar, rechazar y comprobar el contrato
+Aplicar una decisión y verificar sus efectos sobre la propiedad.
+Operaciones → Solicitud Comprar/Rentar → detalle de solicitud.
+Solicitud evaluada, titular e inmueble correctos.
+Para aprobar selecciona Aprobada y presiona Guardar cambios. VIORA abre el formulario de Contratos con la solicitud aprobada seleccionada. Registra el contrato cuando tengas el PDF firmado.
+Comprueba el estado comercial del apartamento y que la ficha y el contrato estén vinculados al cliente correcto.
+Para rechazar selecciona Rechazada cuando corresponda y guarda. Reabre el detalle para confirmar el estado comunicado al cliente.
+La decisión se refleja en las consultas administrativas y en el seguimiento del cliente. La aprobación habilita el registro posterior del contrato de esa operación.
+Si se produce un conflicto de disponibilidad, revisa la solicitud y los contratos vigentes antes de repetir la decisión.
+@solicitud-aprobar|Detalle real de una solicitud de prueba. 1. Estado. 2. Guardar cambios.
+@solicitud-rechazo|Rechazo. 1. Elige Rechazada en Estado. 2. Guarda los cambios cuando corresponda.
+#visitas|Consultar y gestionar visitas
+Revisar citas solicitadas para inmuebles.
+Operaciones → Consulta de visitas.
+Contar con una solicitud de visita.
+Filtra por cliente, cédula o inmueble. Ajusta el estado y los límites de fecha de visita.
+Abre la cita correcta y revisa fecha, hora y observaciones. Usa las acciones de la fila para confirmar el cambio de estado que corresponda.
+Vuelve a filtrar y verifica que la cita aparezca con el estado esperado.
+Identificas la visita y su situación para coordinarla.
+Si no hay resultados, borra los filtros y verifica que estás usando fecha de visita.
+@visitas|Consulta de visitas con controles de búsqueda y fechas.
+#crear-contrato|Registrar un contrato firmado
+Vincular a una solicitud aprobada los términos acordados y el PDF firmado.
+Operaciones → Contratos aprobados → Crear contrato desde solicitud aprobada.
+Solicitud aprobada y activa sin contrato asociado. Copia firmada PDF válida de hasta 5 MB.
+Selecciona la solicitud aprobada. Revisa en la opción seleccionada el cliente, apartamento y operación antes de completar el contrato.
+Escribe un número único de hasta 50 caracteres. Indica la fecha de inicio y, si corresponde, una fecha de finalización igual o posterior.
+Ajusta el monto sugerido al importe pactado. Registra Depósito y Monto de mantenimiento con cero cuando no correspondan. Añade las condiciones si aplica.
+Adjunta el PDF firmado y pulsa Guardar contrato y PDF. Comprueba la confirmación y el nuevo registro. Abre Ver PDF para revisar la copia.
+El contrato queda asociado al cliente y la solicitud. El enlace del PDF se valida por sesión y titular.
+Si no aparece la solicitud, revisa su estado y si ya tiene un contrato. Ante un error de carga, verifica el PDF, su tamaño y el número de contrato.
+@contrato-formulario|Formulario real tras aprobar una solicitud de prueba. Se destacan la solicitud, el monto, el archivo y el botón de guardado.
+@contrato-completo|Antes de guardar, comprueba 1. la solicitud autorizada y 2. el PDF adjunto. Pulsa 3. Guardar contrato y PDF.
+@contrato-guardado|Confirmación real del guardado local. Revisa el mensaje y localiza el contrato registrado.
+#contratos|Consultar contratos y descargar el PDF
+Verificar los documentos generados para operaciones aprobadas.
+Operaciones → Contratos aprobados.
+Tener una aprobación y su contrato asociado.
+Identifica el contrato por cliente, inmueble y número. Revisa fechas de inicio y fin, operación e importes de alquiler y mantenimiento cuando correspondan.
+Abre el PDF desde el registro y comprueba la identidad de ambas partes y los importes. Guarda el archivo desde el visor del navegador.
+Para seguir fechas, abre Vencimiento de contratos. Consulta la propiedad y su historial antes de tratar una renovación.
+Puedes consultar y guardar el contrato asociado al inmueble.
+Si falta el documento, comprueba que la solicitud esté aprobada y que la operación y el cliente sean correctos.
+@contratos|Listado de contratos aprobados.
+#vencimientos|Revisar y renovar contratos
+Controlar fechas de expiración y aplicar una renovación cuando corresponda.
+Operaciones → Vencimiento de contratos.
+Tener un contrato vigente o visible en la consulta y autorización para modificarlo.
+Selecciona el filtro de vencimiento y busca por contrato, cliente o apartamento.
+Abre la acción de renovación de la fila. Indica la nueva fecha final. Completa el nuevo monto si corresponde y añade observaciones cuando sean relevantes.
+Guarda y confirma que la nueva fecha aparezca asociada al contrato esperado.
+La consulta refleja la actualización y permite seguir los próximos vencimientos.
+Si la fecha o el monto son inválidos, corrige los valores y confirma que el contrato permita la operación.
+@vencimientos|Consulta de fechas y renovaciones desde Operaciones.
+#facturacion|Preparar una factura mensual
+Seleccionar el titular, contrato, período y líneas de facturación.
+Operaciones → Facturación Mensual.
+Cliente, propiedad y contrato elegibles. Tener definidos los conceptos e importes aplicables.
+Busca y selecciona el cliente. Espera a que VIORA cargue sus propiedades y selecciona el inmueble para identificar el contrato.
+Selecciona el período. Revisa las fechas y los montos base de alquiler y mantenimiento que se muestran.
+Añade o selecciona los conceptos disponibles en el formulario y comprueba los montos en cada línea. Revisa subtotal, impuestos, total y datos fiscales si corresponde.
+Si estás preparando un documento con comprobante fiscal, valida el tipo y los datos del comprador antes de confirmar la emisión.
+El borrador visible tiene cliente, propiedad, período y montos coherentes.
+Si no aparecen propiedades, comprueba la selección del cliente y la existencia de un contrato válido. Si existe otra factura del mismo período, consulta la previa antes de repetir.
+@facturacion|Formulario real de facturación y punto de selección del cliente.
+@factura-preparada|1. Cliente. 2. Período. 3. Concepto marcado antes de generar la factura de prueba.
+#emitir|Generar, consultar y guardar la factura
+Registrar la factura y comprobar el documento que realmente se guardó.
+Operaciones → Facturación Mensual → generar factura. Operaciones → Consulta de facturas.
+Formulario revisado y autorizado. Para demostraciones utiliza datos locales, sin emisión fiscal real.
+Revisa período y concepto por concepto antes de generar. Ejecuta la acción una vez y espera la respuesta.
+Anota el número de factura. En Consulta de facturas filtra por cliente, número, período, fechas o estado.
+Abre el detalle. Compara conceptos, subtotal, impuestos, saldo y estado con el resultado esperado. Visualiza o descarga el PDF disponible.
+La factura aparece con su número de documento y estado. Su PDF se recupera desde el detalle.
+Si la respuesta se interrumpe, busca el documento por cliente y período antes de volver a generar.
+@facturacion|Vista de emisión con controles y resumen.
+@facturas|Consulta administrativa de documentos anteriores.
+@factura-emitida|Factura interna emitida en QA. Comprueba el número y los enlaces del PDF.
+#pagar|Registrar un pago de factura
+Aplicar al documento correcto un pago que efectivamente se recibió.
+Operaciones → Consulta de facturas → Ver → Registrar pago → fila de la factura.
+Factura con saldo y evidencia del pago recibido.
+Abre la factura y comprueba titular, período, total y saldo. Distingue un pago completo de un abono parcial.
+Indica monto y método. Las opciones admitidas son Efectivo, Transferencia, Tarjeta y Cheque. Introduce la referencia y los detalles que correspondan al método.
+Confirma el registro. Vuelve a abrir la factura y comprueba que el historial muestre el pago y que el saldo se recalculó.
+El pago queda asociado a la factura. Si el saldo se cubre por completo, la factura pasa al estado correspondiente.
+Si falla el guardado, verifica importe, saldo y referencia antes de reintentar. Si el pago ya figura en el historial, evita duplicarlo.
+@facturas|Consulta inicial para localizar la factura sobre la que se registra el pago.
+@pago-formulario|1. Escribe el monto. 2. Selecciona el medio de pago. 3. Pulsa Registrar pago.
+@pago-registrado|El abono de prueba queda en el historial y la factura conserva el saldo restante.
+#ecf|Consultar comprobantes fiscales electrónicos
+Distinguir la factura interna del estado fiscal y revisar el resultado disponible.
+Operaciones → Facturación Mensual o Consulta de facturas → detalle.
+La emisión requiere configuración válida, emisor confirmado y tipos autorizados para ese ambiente.
+En facturación, verifica la configuración vigente y el tipo que ofrece la pantalla. E31 requiere los datos fiscales del comprador. E32 corresponde a consumo electrónico cuando está habilitado.
+En la factura consulta el estado y los datos del comprobante. Un comprobante pendiente de configuración o conciliación requiere revisión antes de tratarlo como aceptado.
+Si la acción de reenvío está habilitada, revisa primero el estado existente. Corrige los datos o consulta al responsable de integración cuando corresponda.
+Distingues entre factura guardada y comprobante aceptado. Se consulta el documento fiscal disponible según el estado real.
+El ambiente de prueba utiliza credenciales y configuración propias. El entorno local usado para este manual se ejecutó sin habilitar emisión fiscal. Verifica la habilitación antes de operar en otro ambiente.
+@facturas|Entrada al detalle donde aparece la información fiscal cuando está disponible.
+@ecf-pendiente|Estado fiscal pendiente de configuración tras emitir una factura interna en QA.
+#notas|Revisar notas de crédito
+Identificar el flujo disponible para una corrección fiscal documentada.
+Consulta de facturas → detalle → sección de notas, cuando esté habilitada.
+Documento elegible, autorización y datos de la referencia original.
+Abre la factura original y comprueba su identificador fiscal y estado. Revisa las opciones de tipo de nota ofrecidas en la sección.
+Completa la referencia y el motivo exigidos. Comprueba los datos antes de confirmar una emisión en el ambiente autorizado.
+Consulta el resultado desde la factura. Verifica la respuesta fiscal antes de comunicar que se completó la corrección.
+Puedes seguir la corrección asociada al comprobante original dependiendo de la habilitación.
+Si la emisión está bloqueada o la factura original no es elegible, revisa permisos, estado del comprobante y configuración. Las capturas del manual local no incluyen emisión de una nota.
+#cxc|Consultar cuentas por cobrar de inquilinos
+Identificar importes de alquiler y mantenimiento por contrato activo.
+Clientes y cobros → Cuentas por cobrar Inquilinos.
+Contratos y facturas emitidas para los casos que deban conciliarse.
+Abre el listado y localiza al titular con los controles disponibles. Revisa el inmueble y los importes mensuales de alquiler y mantenimiento.
+Para determinar una deuda real, abre Consulta de facturas y examina el saldo por documento y vencimiento.
+Desde la factura registra el pago cuando proceda. Revisa después el saldo y el historial de movimientos.
+Distingues cargos mensuales pactados de las cuentas pendientes y saldadas.
+Si un contrato figura con importe mensual pero sin documento, verifica el período y la facturación antes de interpretar la cifra como deuda.
+@saldos|Listado de importes mensuales de contratos activos.
+#consulta-clientes|Consultar fichas administrativas
+Localizar clientes y contrastar sus datos antes de una operación.
+Clientes y cobros → Consultas de clientes.
+Tener un nombre u otro identificador para buscar.
+Usa la búsqueda y los filtros que muestra la pantalla. Verifica la ficha correspondiente antes de iniciar un trámite de cobro.
+Si necesitas actualizar datos, abre Registrar → Clientes y usa Editar sobre el registro correcto.
+La consulta permite confirmar la identidad del titular asociado al trámite.
+Si hay coincidencias similares, comprueba el registro con datos autorizados antes de modificarlo.
+@consulta-clientes|Consulta administrativa de clientes.
+#cobros|Conciliar pagos registrados
+Buscar movimientos de caja y comprobar el medio de pago.
+Clientes y cobros → Consultas de cobros.
+Pago registrado en una factura.
+Escribe cliente, cédula o factura. Selecciona Desde, Hasta y Método de pago, según el movimiento que buscas.
+Revisa fecha, método, monto y documento. Contrasta con el PDF o detalle de la factura cuando esté disponible.
+Para consultar las cuentas saldadas, abre Consulta de facturas y filtra por el estado pagado.
+Puedes cruzar la información de un pago con el documento original.
+Si el pago no aparece, amplía las fechas y revisa el método y la referencia registrados.
+@cobros|Filtros de cliente, fechas y métodos de pago.
+#reparaciones|Asignar y resolver reparaciones
+Dar seguimiento a las averías reportadas por clientes.
+Operaciones → Reparaciones.
+Solicitud de reparación registrada y datos para coordinar la atención.
+Filtra por estado y abre la incidencia. Revisa propiedad, ubicación, prioridad y descripción.
+Si corresponde, asigna un suplidor y actualiza el estado. Usa los campos habilitados para reflejar el avance.
+Guarda y revisa el nuevo estado. Confirma con el cliente la atención antes de marcar el trabajo como resuelto según el flujo disponible.
+El cambio aparece en la lista administrativa y en el seguimiento del cliente.
+Si no puedes guardar, revisa las transiciones disponibles y si el suplidor sigue habilitado.
+@reparaciones|Pantalla administrativa de reparaciones con filtro de estado.
+@reparacion-gestion|Incidencia de prueba. 1. Selecciona el estado de atención. 2. Guarda.
+@reparacion-gestionada|Resultado guardado en el listado administrativo.
+#mensual|Programar mantenimiento de áreas comunes
+Gestionar tareas periódicas de un condominio.
+Operaciones → Mantenimiento mensual.
+Tener un condominio elegible y un mes de trabajo definido.
+Selecciona el mes y aplica los filtros. Identifica el condominio y la tarea correspondiente.
+Revisa los campos de programación. Si hay suplidor asignable, selecciónalo y actualiza el estado y los datos de realización según corresponda.
+Guarda y vuelve a consultar el mes para comprobar el estado.
+El programa del mes refleja los datos que guardaste para cada tarea.
+Si la tarea no aparece, verifica el mes, el condominio y los filtros antes de intentar registrar otra.
+@mensual|Consulta y actualización del mantenimiento de áreas comunes.
+#suscripciones|Verificar el acceso asociado a PayPal
+Interpretar por qué una cuenta de cliente no puede abrir el catálogo.
+Configuración → Usuarios. Reportes → Ingresos, renovaciones, vencimientos y cancelaciones de suscripciones.
+Tener identificado el usuario y, cuando exista, la referencia PayPal.
+Comprueba en Usuarios que la cuenta y su rol correspondan al cliente. Para seguimiento agregado, abre el reporte de suscripciones.
+Si el cliente está pendiente o vencido, indícale que vuelva a iniciar sesión para reanudar la activación. Solicita una referencia de PayPal cuando haya un importe debitado.
+Para conciliación individual revisa la confirmación en el canal administrativo autorizado de PayPal y el estado procesado por VIORA. El acceso depende de vigencia y confirmación.
+Puedes distinguir una incidencia de credenciales de un acceso pendiente de suscripción.
+El menú revisado no expone un mantenimiento de suscripciones para marcar pagos de PayPal de forma manual. Escala divergencias a quien administra la integración.
+@reporte-30|Resultado de demostración del reporte de suscripciones. Permite revisar agregados según filtros.
+#reportes|Generar y exportar reportes
+Ejecutar un reporte del catálogo, interpretar la tabla y guardar su PDF.
+Menú lateral → Reportes → Centro de reportes.
+Cuenta administrativa y fuente de datos con registros para la consulta.
+Revisa los indicadores y elige fuente real o demostración. Completa las fechas y los filtros de zona, condominio o propiedad según el análisis.
+Busca por nombre o elige una categoría. Abre el reporte y presiona Generar reporte.
+Lee el resumen y el período antes de comparar la tabla. Si hay gráfico, revisa qué variable numérica representa. Las notas aclaran datos parciales y cálculos.
+Usa Abrir PDF o Descargar PDF. Consulta el historial para recuperar el resultado guardado con sus filtros originales.
+Obtienes un reporte con los resultados del período y un documento recuperable.
+Si queda sin filas, amplía el período o cambia la fuente. Usa los datos de demostración únicamente para practicar o explicar el reporte.
+@reportes|Centro de reportes en la sesión administrativa.
+@reporte-generar|1. Busca el reporte. 2. Abre su ficha y pulsa Generar reporte.
+@reporte-exportar|Resultado real de demostración. 1. Abrir PDF. 2. Descargar PDF.
+#ia|Consultar reportes en lenguaje natural
+Formular una consulta y verificar el resultado administrativo antes de usarlo.
+Reportes o botón flotante Asistente IA.
+Cuenta administrativa y servicio de IA disponible.
+Indica una consulta específica como «Genera un reporte de las zonas con mayor rentabilidad» o «Muéstrame las propiedades disponibles». Añade período, zona y fuente si son relevantes.
+Para saldos e ingresos, prueba «¿Cuáles son los clientes con mayores balances pendientes?» o «Genera un reporte de ingresos mensuales por alquiler».
+Para ocupación y reparaciones, prueba «Muéstrame los condominios con mayor ocupación» o «Genera un reporte de solicitudes de mantenimiento pendientes».
+Lee los filtros aplicados. Si el asistente ofrece un reporte o PDF, verifica que título, período y fuente coincidan. Si abre otro reporte, genera el correcto en el catálogo.
+La consulta queda acotada a los datos que permite la cuenta y a los reportes disponibles.
+Si el servicio responde con error, utiliza la búsqueda y los filtros del catálogo de reportes para producir el mismo tipo de resultado.
+@reportes|Punto de acceso al catálogo administrativo y a sus filtros.
+@gemini-rentabilidad|Consulta real de rentabilidad con datos de demostración.
+@gemini-ocupacion|Respuesta real sobre ocupación. Comprueba las cifras en el reporte de VIORA.
+@gemini-ingresos|Consulta real de ingresos. Comprueba el título y el período del reporte generado antes de conservar el PDF.
+#analisis-datos|Completar datos para el análisis
+Registrar gastos, inversiones y atributos utilizados en los reportes.
+Reportes → Completar gastos, inversiones y datos de propiedades.
+Datos comprobados y fuente correcta. Usar la fuente de demostración para practicar.
+Elige Gasto operativo, Inversión o Datos de propiedad. Selecciona el condominio y la propiedad cuando corresponda.
+Para gasto o inversión completa fecha, monto DOP, concepto y referencia única. Los gastos comunes pueden registrarse sin propiedad. Evita repetir como gasto operativo un mantenimiento ya registrado.
+Para datos de propiedad utiliza su tipo y fecha disponible desde cuando exista evidencia del dato.
+Guarda y genera el reporte correspondiente con las mismas fechas y fuente para comprobar el efecto.
+El dato queda disponible para los cálculos del tipo de reporte que lo utiliza.
+Si no se guarda, verifica relaciones, referencias duplicadas, tipo de dato e importe. Los registros de demostración se conservan en su propia fuente.
+@bi-registro|Formulario real para completar datos de análisis.
+
+#auditoria|Auditoría y trazabilidad
+Rastrear quién realizó una acción, cuándo y qué se registró.
+Configuración → Auditoría y Trazabilidad.
+Cuenta administrativa y referencias del caso.
+Filtra por usuario, módulo, acción, intervalo de fechas y estado según los campos disponibles. Usa una referencia o identificador para rastrear una entidad.
+Abre el evento. Revisa el momento, actor, resultado y cambios visibles. Distingue el origen humano de otros orígenes del sistema.
+Usa las opciones de exportación disponibles para la vista o lote seleccionados. Verifica el alcance y evita divulgar eventos que incluyan información sensible.
+Puedes reconstruir la secuencia registrada para el caso y exportar la evidencia disponible.
+Si no aparecen filas, amplía el rango y revisa la referencia. La hora se interpreta según el contexto que indique la pantalla.
+@auditoria|Pantalla real de trazabilidad para administración.
+@auditoria-filtros|Filtros de fecha y estado para el historial.
+@auditoria-detalle|Detalle real de un evento del entorno de pruebas.
+#configuracion|Administrar configuración y consultar manuales
+Encontrar las pantallas de acceso y ayuda desde el mismo menú.
+Configuración → Usuarios, Roles, Auditoría y Trazabilidad o Manuales y ayuda.
+Tener una sesión administrativa.
+Usa Usuarios y Roles para revisar acceso. Usa Auditoría y Trazabilidad cuando necesites comprobar actividad registrada.
+En Manuales y ayuda selecciona el manual de usuario o el de administrador. Consulta el texto o busca por módulo o procedimiento.
+Abre el visor, amplía a pantalla completa si el navegador lo admite o selecciona Descargar PDF. Usa Imprimir para abrir la vista de impresión.
+Ambos manuales están disponibles desde la misma pantalla para el administrador.
+Si se deniega el acceso administrativo, comprueba la cuenta y su rol activo.
+#problemas|Preguntas frecuentes y solución de problemas
+Identificar la pantalla y los datos mínimos para resolver una incidencia.
+Menú administrativo → módulo relacionado.
+Contar con la pantalla, fecha y referencia del caso.
+¿El inmueble no aparece? Comprueba el estado del apartamento, la disponibilidad para publicar, la operación y los filtros.
+¿No aparece el cliente en Facturación? Revisa la ficha y el contrato elegible. Confirma después que el servicio cargó las propiedades.
+¿La factura existe pero el e-CF sigue pendiente? Consulta el detalle, el estado fiscal y el ambiente antes de intentar un reenvío.
+¿Un reporte vacío indica un fallo? Verifica fechas y fuente. Lee las notas para identificar campos sin datos.
+¿Una reparación no se resuelve en el listado? Reabre el caso, revisa el estado guardado y confirma los datos con el responsable asignado.
+Puedes determinar si debes corregir un registro, ajustar un filtro o escalar una incidencia.
+Conserva referencias y hora de los errores. Protege los datos de clientes al compartir evidencias.
+#glosario|Glosario y cierre
+Interpretar los términos comunes de facturación, control y análisis.
+Manuales y ayuda → Manual de administrador.
+Conocer el módulo que originó el dato.
+Saldo es el monto pendiente de una factura. Conciliar es comprobar un movimiento registrado contra la evidencia del pago.
+e-CF es el comprobante fiscal electrónico. ITBIS es el impuesto que puede aplicarse al concepto según configuración.
+Ocupación es la relación medida para el conjunto de apartamentos elegibles. Rentabilidad relaciona cobros y gastos según el cálculo descrito en el reporte.
+Usa el estado guardado en el módulo y el PDF correspondiente al período como referencia al comunicar un resultado.
+Puedes interpretar los datos según el documento o módulo que los generó.
+Si dos cifras difieren, revisa fecha de corte, fuente, moneda y método de cálculo.

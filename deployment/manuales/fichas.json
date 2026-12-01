@@ -1,0 +1,19 @@
+{
+  "version": "1.1",
+  "fecha": "2026-11-30",
+  "fecha_visible": "30 de noviembre de 2026",
+  "usuario": {
+    "titulo": "Manual de usuario",
+    "archivo": "Manual_de_Usuario_VIORA.pdf",
+    "descripcion": "Consulta propiedades, solicitudes, contratos, reparaciones y facturas desde tu cuenta.",
+    "alcance": "Guía para clientes sobre el acceso, la suscripción y las operaciones que se realizan desde el menú de propiedades.",
+    "acceso": "Navegador actualizado, conexión a Internet y cuenta registrada. El catálogo requiere una suscripción vigente."
+  },
+  "administrador": {
+    "titulo": "Manual de administrador",
+    "archivo": "Manual_de_Administrador_VIORA.pdf",
+    "descripcion": "Gestiona inmuebles, solicitudes, facturación, cobros, reportes y auditoría.",
+    "alcance": "Guía para administrar registros, operaciones inmobiliarias, facturación, cuentas por cobrar, reportes y controles de acceso.",
+    "acceso": "Navegador actualizado, conexión a Internet y una cuenta activa con rol administrativo. Las integraciones requieren la configuración del entorno."
+  }
+}

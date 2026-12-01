@@ -1,0 +1,31 @@
+﻿.ayuda { min-width: 0; color: #0f1f19; }
+.ayuda [hidden] { display: none; }
+.ayuda h1 { margin: 14px 0 22px; color: #0f382b; }
+.ayuda-tarjetas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.ayuda-panel { padding: clamp(14px, 3vw, 28px); margin-block: 12px; border: 1px solid #e3e9e5; border-radius: 14px; background: white; box-shadow: var(--m-sombra); overflow-wrap: anywhere; }
+.ayuda-panel h2 { color: #0f382b; margin: 0 0 10px; }
+.ayuda-panel li { margin-block: 6px; }
+.ayuda-panel dd { margin: 2px 0 10px; }
+.ayuda-panel dt { font-weight: 700; }
+.ayuda-panel img { display: block; width: auto; max-width: 100%; margin-inline: auto; }
+.ayuda-panel figure { margin: 16px 0; }
+.ayuda-panel figcaption { font-size: .91rem; margin-top: 8px; color: #465e53; }
+.ayuda-icono { font-size: 2rem; color: #185743; }
+.ayuda-acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-block: 14px; }
+.ayuda-acciones a, .ayuda button { background: #0f382b; color: white; padding: 9px 13px; border: 0; border-radius: 8px; text-decoration: none; font: inherit; cursor: pointer; }
+.ayuda-acciones a:hover, .ayuda button:hover { background: #185743; }
+.ayuda-volver, .ayuda-panel nav a, .ayuda-panel ol a { color: #185743; }
+.ayuda-busqueda { display: block; margin-bottom: 6px; font-weight: 650; }
+#ayuda-buscar { box-sizing: border-box; width: min(100%, 34rem); padding: 10px; border: 1px solid #879c92; border-radius: 8px; font: inherit; }
+#ayuda-pdf { display: block; width: 100%; height: 76vh; border: 1px solid #879c92; background: white; }
+#ayuda-pdf:fullscreen { width: 100%; height: 100%; }
+.ayuda-impresion .diseño { display: block; }
+.ayuda-impresion .ayuda { max-width: 64rem; margin: auto; padding: 20px; }
+@media print {
+    @page { size: A4; margin: 14mm; }
+    .ayuda-impresion, .ayuda-impresion .ayuda { padding: 0; background: white; }
+    .ayuda-impresion .ayuda-volver, #ayuda-imprimir { display: none; }
+    .ayuda-impresion .ayuda-panel { border: 0; box-shadow: none; padding: 0; }
+    .ayuda-impresion section { break-before: page; }
+    .ayuda-impresion figure { break-inside: avoid; }
+}

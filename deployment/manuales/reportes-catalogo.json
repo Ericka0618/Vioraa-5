@@ -1,0 +1,182 @@
+﻿[
+    {
+        "id": 1,
+        "nombre": "Zonas con mayor rentabilidad",
+        "categoria": "Finanzas",
+        "descripcion": "Compara el margen neto de los cobros registrados, descontando gastos operativos y mantenimientos realizados."
+    },
+    {
+        "id": 2,
+        "nombre": "Zonas con menor rentabilidad",
+        "categoria": "Finanzas",
+        "descripcion": "Identifica las zonas con menor margen neto y las que requieren completar informaci\u00f3n de gastos."
+    },
+    {
+        "id": 3,
+        "nombre": "Condominios con mayor rentabilidad",
+        "categoria": "Finanzas",
+        "descripcion": "Ordena los condominios por margen neto e incluye beneficio, inversi\u00f3n registrada y ROI."
+    },
+    {
+        "id": 4,
+        "nombre": "Propiedades que generan mayores ingresos",
+        "categoria": "Finanzas",
+        "descripcion": "Ordena las propiedades por ingresos efectivamente cobrados; los gastos comunes permanecen a nivel de condominio."
+    },
+    {
+        "id": 5,
+        "nombre": "Comparaci\u00f3n de ingresos y gastos por condominio",
+        "categoria": "Finanzas",
+        "descripcion": "Contrasta cobros con gastos operativos y mantenimientos realizados, sin duplicar pagos."
+    },
+    {
+        "id": 6,
+        "nombre": "Ingresos mensuales por alquiler",
+        "categoria": "Finanzas",
+        "descripcion": "Agrupa cobros de contratos de alquiler por mes de pago; incluye los conceptos de sus facturas."
+    },
+    {
+        "id": 7,
+        "nombre": "Ingresos por venta de propiedades",
+        "categoria": "Finanzas",
+        "descripcion": "Muestra cobros de contratos de venta, sin confundir el precio publicado con ingresos reales."
+    },
+    {
+        "id": 8,
+        "nombre": "Evoluci\u00f3n mensual y anual de los ingresos",
+        "categoria": "Finanzas",
+        "descripcion": "Compara los ingresos cobrados por mes y a\u00f1o, incluyendo meses sin cobros."
+    },
+    {
+        "id": 9,
+        "nombre": "Proyecci\u00f3n de ingresos futuros",
+        "categoria": "Finanzas",
+        "descripcion": "Estima hasta doce meses con el promedio de los \u00faltimos tres meses completos del per\u00edodo. No garantiza ingresos."
+    },
+    {
+        "id": 10,
+        "nombre": "Rentabilidad seg\u00fan el tipo de propiedad",
+        "categoria": "Finanzas",
+        "descripcion": "Distingue contratos de alquiler y venta. Los gastos comunes sin atribuci\u00f3n se explican por separado."
+    },
+    {
+        "id": 11,
+        "nombre": "Propiedades disponibles por zona",
+        "categoria": "Propiedades",
+        "descripcion": "Cuenta apartamentos activos con estado Disponible, agrupados por ciudad del condominio."
+    },
+    {
+        "id": 12,
+        "nombre": "Propiedades ocupadas por zona",
+        "categoria": "Propiedades",
+        "descripcion": "Cuenta ocupaciones vigentes a la fecha final; excluye propiedades vendidas de la base de alquiler."
+    },
+    {
+        "id": 13,
+        "nombre": "Porcentaje de ocupaci\u00f3n por condominio",
+        "categoria": "Propiedades",
+        "descripcion": "Calcula ocupadas \/ apartamentos activos para ocupaci\u00f3n, excluyendo vendidos y los destinados solo a venta."
+    },
+    {
+        "id": 14,
+        "nombre": "Zonas con mayor demanda de propiedades",
+        "categoria": "Propiedades",
+        "descripcion": "Mide demanda por solicitudes recibidas en el per\u00edodo, incluidas zonas sin solicitudes."
+    },
+    {
+        "id": 15,
+        "nombre": "Propiedades con mayor tiempo sin ocupar",
+        "categoria": "Propiedades",
+        "descripcion": "Mide d\u00edas desde la \u00faltima salida o publicaci\u00f3n conocida. Si no existe fecha, muestra dato faltante."
+    },
+    {
+        "id": 16,
+        "nombre": "Precio promedio de alquiler por zona",
+        "categoria": "Propiedades",
+        "descripcion": "Promedia precios publicados de alquiler positivos; no representa cobros ni beneficio."
+    },
+    {
+        "id": 17,
+        "nombre": "Precio promedio de venta por zona",
+        "categoria": "Propiedades",
+        "descripcion": "Promedia precios publicados de venta positivos; no representa ingresos efectivamente cobrados."
+    },
+    {
+        "id": 18,
+        "nombre": "Comparaci\u00f3n entre propiedades vendidas y alquiladas",
+        "categoria": "Propiedades",
+        "descripcion": "Compara operaciones de venta y alquiler registradas en contratos iniciados en el per\u00edodo."
+    },
+    {
+        "id": 19,
+        "nombre": "Clientes con mayor historial de pagos",
+        "categoria": "Clientes",
+        "descripcion": "Agrupa pagos registrados por cliente, sin exponer c\u00e9dula, correo ni tel\u00e9fono."
+    },
+    {
+        "id": 20,
+        "nombre": "Clientes con pagos pendientes o atrasados",
+        "categoria": "Clientes",
+        "descripcion": "Muestra saldos actuales de facturas emitidas en el per\u00edodo y distingue los vencidos."
+    },
+    {
+        "id": 21,
+        "nombre": "Cantidad de clientes activos e inactivos",
+        "categoria": "Clientes",
+        "descripcion": "Considera clientes vinculados a contratos o solicitudes; el estado es el actual."
+    },
+    {
+        "id": 22,
+        "nombre": "Solicitudes aprobadas, rechazadas y pendientes",
+        "categoria": "Clientes",
+        "descripcion": "Agrupa las solicitudes recibidas por su estado actual."
+    },
+    {
+        "id": 23,
+        "nombre": "Zonas con mayor cantidad de solicitudes",
+        "categoria": "Clientes",
+        "descripcion": "Cuenta solicitudes recibidas por zona geogr\u00e1fica."
+    },
+    {
+        "id": 24,
+        "nombre": "Facturas pagadas y pendientes",
+        "categoria": "Facturaci\u00f3n",
+        "descripcion": "Compara importes facturados y saldos actuales, excluyendo borradores y facturas anuladas."
+    },
+    {
+        "id": 25,
+        "nombre": "Cuentas por cobrar por cliente y condominio",
+        "categoria": "Facturaci\u00f3n",
+        "descripcion": "Detalla saldo pendiente actual por cliente y condominio de facturas del per\u00edodo."
+    },
+    {
+        "id": 26,
+        "nombre": "M\u00e9todos de pago m\u00e1s utilizados",
+        "categoria": "Facturaci\u00f3n",
+        "descripcion": "Cuenta pagos y suma cobros por m\u00e9todo registrado en factura_pago."
+    },
+    {
+        "id": 27,
+        "nombre": "Comportamiento mensual de los cobros",
+        "categoria": "Facturaci\u00f3n",
+        "descripcion": "Agrupa cobros reales por mes de fecha_pago, con meses sin actividad."
+    },
+    {
+        "id": 28,
+        "nombre": "Condominios con mayores gastos de mantenimiento",
+        "categoria": "Mantenimiento",
+        "descripcion": "Suma costos de mantenimiento realizado, por fecha de realizaci\u00f3n, sin incluir trabajos programados."
+    },
+    {
+        "id": 29,
+        "nombre": "Solicitudes de mantenimiento por estado, frecuencia y propiedad",
+        "categoria": "Mantenimiento",
+        "descripcion": "Agrupa solicitudes de reparaci\u00f3n por mes, propiedad y estado actual."
+    },
+    {
+        "id": 30,
+        "nombre": "Ingresos, renovaciones, vencimientos y cancelaciones de suscripciones",
+        "categoria": "Mantenimiento",
+        "descripcion": "Separa monedas. Los ingresos provienen de pagos de suscripciones confirmados; las fechas pr\u00f3ximas no prueban una renovaci\u00f3n."
+    }
+]

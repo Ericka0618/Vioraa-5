@@ -1,0 +1,10 @@
+{
+  "build": "471cbe86-b4ea-46ea-add6-bdf15404e74c",
+  "image": "us-central1-docker.pkg.dev/viora-514300/viora/web:manuales-20261201002137",
+  "previous": "viora-00033-xot",
+  "base": "us-central1-docker.pkg.dev/viora-514300/viora/web@sha256:538de68336ad06cea1e641b054954c38b893721257bd9e316b01e80b48030eae",
+  "digest": "us-central1-docker.pkg.dev/viora-514300/viora/web@sha256:abc8621986e19a66f82177f3bb1c483c704d842f05a8d0d76d86d3c7e788e450",
+  "revision": "viora-00036-hem",
+  "candidate": "https://manuales-review---viora-6ikx2ezlba-uc.a.run.app",
+  "runtime_configuration_preserved": true
+}

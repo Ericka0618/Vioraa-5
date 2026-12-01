@@ -1,0 +1,100 @@
+{
+  "url": "https://manuales-review---viora-6ikx2ezlba-uc.a.run.app",
+  "pruebas": [
+    {
+      "ruta": "/healthz.php",
+      "http": 200,
+      "correcto": true
+    },
+    {
+      "ruta": "/login/login.php",
+      "http": 200,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=usuario&vista=leer",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=usuario&vista=visor",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=usuario&vista=pdf",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=usuario&vista=descargar",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=usuario&vista=imprimir",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=usuario&vista=imagen",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=administrador&vista=leer",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=administrador&vista=visor",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=administrador&vista=pdf",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=administrador&vista=descargar",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=administrador&vista=imprimir",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/configuracion/manuales.php?manual=administrador&vista=imagen",
+      "http": 302,
+      "correcto": true
+    },
+    {
+      "ruta": "/conf/manuales/administrador/contenido.php",
+      "http": 403,
+      "correcto": true
+    },
+    {
+      "ruta": "/conf/manuales/administrador/documento.php",
+      "http": 403,
+      "correcto": true
+    },
+    {
+      "ruta": "/conf/manuales/administrador/auditoria.php",
+      "http": 403,
+      "correcto": true
+    },
+    {
+      "ruta": "/deployment/manuales/entrega/Manual_de_Administrador_VIORA.pdf",
+      "http": 404,
+      "correcto": true
+    }
+  ]
+}

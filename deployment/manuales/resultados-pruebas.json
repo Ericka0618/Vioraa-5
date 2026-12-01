@@ -1,0 +1,214 @@
+[
+  {
+    "prueba": "Anónimo sin acceso a leer",
+    "resultado": true
+  },
+  {
+    "prueba": "Anónimo sin acceso a visor",
+    "resultado": true
+  },
+  {
+    "prueba": "Anónimo sin acceso a pdf",
+    "resultado": true
+  },
+  {
+    "prueba": "Anónimo sin acceso a descargar",
+    "resultado": true
+  },
+  {
+    "prueba": "Anónimo sin acceso a imprimir",
+    "resultado": true
+  },
+  {
+    "prueba": "Anónimo sin acceso a imagen",
+    "resultado": true
+  },
+  {
+    "prueba": "Archivo directo contenido devuelve 404 sin contenido",
+    "resultado": true
+  },
+  {
+    "prueba": "Archivo directo documento devuelve 404 sin contenido",
+    "resultado": true
+  },
+  {
+    "prueba": "Archivo directo auditoria devuelve 404 sin contenido",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN abre Configuración → Manuales y ayuda",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario filtro sin tildes devuelve subconjunto",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario ancla del índice",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario capturas protegidas accesibles",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario imagen inexistente",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario iframe PDF apunta al documento protegido",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario pantalla completa",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario PDF íntegro y con índice interno",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario descarga binariamente idéntica al PDF visible",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/usuario acción de impresión y salida A4",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador filtro sin tildes devuelve subconjunto",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador ancla del índice",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador capturas protegidas accesibles",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador imagen inexistente",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador iframe PDF apunta al documento protegido",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador pantalla completa",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador PDF íntegro y con índice interno",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador descarga binariamente idéntica al PDF visible",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN/administrador acción de impresión y salida A4",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN navegación móvil por Configuración",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN tarjetas en 390 px sin desbordamiento",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN lector móvil sin desbordamiento",
+    "resultado": true
+  },
+  {
+    "prueba": "ADMIN sin excepciones JavaScript",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE abre Configuración → Manuales y ayuda",
+    "resultado": true
+  },
+  {
+    "prueba": "Cliente bloqueado en leer administrativo",
+    "resultado": true
+  },
+  {
+    "prueba": "Cliente bloqueado en visor administrativo",
+    "resultado": true
+  },
+  {
+    "prueba": "Cliente bloqueado en pdf administrativo",
+    "resultado": true
+  },
+  {
+    "prueba": "Cliente bloqueado en descargar administrativo",
+    "resultado": true
+  },
+  {
+    "prueba": "Cliente bloqueado en imprimir administrativo",
+    "resultado": true
+  },
+  {
+    "prueba": "Cliente bloqueado en imagen administrativo",
+    "resultado": true
+  },
+  {
+    "prueba": "Cliente bloqueado en acceso directo de archivo administrativo",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario filtro sin tildes devuelve subconjunto",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario ancla del índice",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario capturas protegidas accesibles",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario imagen inexistente",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario iframe PDF apunta al documento protegido",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario pantalla completa",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario PDF íntegro y con índice interno",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario descarga binariamente idéntica al PDF visible",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE/usuario acción de impresión y salida A4",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE navegación móvil por Configuración",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE tarjetas en 390 px sin desbordamiento",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE lector móvil sin desbordamiento",
+    "resultado": true
+  },
+  {
+    "prueba": "CLIENTE sin excepciones JavaScript",
+    "resultado": true
+  }
+]

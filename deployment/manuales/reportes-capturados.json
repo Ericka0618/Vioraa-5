@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "titulo": "Zonas con mayor rentabilidad"
+  },
+  {
+    "id": 2,
+    "titulo": "Zonas con menor rentabilidad"
+  },
+  {
+    "id": 3,
+    "titulo": "Condominios con mayor rentabilidad"
+  },
+  {
+    "id": 4,
+    "titulo": "Propiedades que generan mayores ingresos"
+  },
+  {
+    "id": 5,
+    "titulo": "Comparación de ingresos y gastos por condominio"
+  },
+  {
+    "id": 6,
+    "titulo": "Ingresos mensuales por alquiler"
+  },
+  {
+    "id": 7,
+    "titulo": "Ingresos por venta de propiedades"
+  },
+  {
+    "id": 8,
+    "titulo": "Evolución mensual y anual de los ingresos"
+  },
+  {
+    "id": 9,
+    "titulo": "Proyección de ingresos futuros"
+  },
+  {
+    "id": 10,
+    "titulo": "Rentabilidad según el tipo de propiedad"
+  },
+  {
+    "id": 11,
+    "titulo": "Propiedades disponibles por zona"
+  },
+  {
+    "id": 12,
+    "titulo": "Propiedades ocupadas por zona"
+  },
+  {
+    "id": 13,
+    "titulo": "Porcentaje de ocupación por condominio"
+  },
+  {
+    "id": 14,
+    "titulo": "Zonas con mayor demanda de propiedades"
+  },
+  {
+    "id": 15,
+    "titulo": "Propiedades con mayor tiempo sin ocupar"
+  },
+  {
+    "id": 16,
+    "titulo": "Precio promedio de alquiler por zona"
+  },
+  {
+    "id": 17,
+    "titulo": "Precio promedio de venta por zona"
+  },
+  {
+    "id": 18,
+    "titulo": "Comparación entre propiedades vendidas y alquiladas"
+  },
+  {
+    "id": 19,
+    "titulo": "Clientes con mayor historial de pagos"
+  },
+  {
+    "id": 20,
+    "titulo": "Clientes con pagos pendientes o atrasados"
+  },
+  {
+    "id": 21,
+    "titulo": "Cantidad de clientes activos e inactivos"
+  },
+  {
+    "id": 22,
+    "titulo": "Solicitudes aprobadas, rechazadas y pendientes"
+  },
+  {
+    "id": 23,
+    "titulo": "Zonas con mayor cantidad de solicitudes"
+  },
+  {
+    "id": 24,
+    "titulo": "Facturas pagadas y pendientes"
+  },
+  {
+    "id": 25,
+    "titulo": "Cuentas por cobrar por cliente y condominio"
+  },
+  {
+    "id": 26,
+    "titulo": "Métodos de pago más utilizados"
+  },
+  {
+    "id": 27,
+    "titulo": "Comportamiento mensual de los cobros"
+  },
+  {
+    "id": 28,
+    "titulo": "Condominios con mayores gastos de mantenimiento"
+  },
+  {
+    "id": 29,
+    "titulo": "Solicitudes de mantenimiento por estado, frecuencia y propiedad"
+  },
+  {
+    "id": 30,
+    "titulo": "Ingresos, renovaciones, vencimientos y cancelaciones de suscripciones"
+  }
+]
