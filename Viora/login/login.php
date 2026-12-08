@@ -1,5 +1,7 @@
 <?php
 session_start();
+header('Cache-Control: no-store');
+$csrf2fa = $_SESSION['csrf_2fa'] ??= bin2hex(random_bytes(32));
 
 // Si ya está logueado, lo mando al dashboard
 if (!empty($_SESSION['logged_in']) && $_SESSION['logged_in'] === true) {
@@ -35,11 +37,12 @@ if (!empty($_SESSION['logged_in']) && $_SESSION['logged_in'] === true) {
 
       <!-- Apunta a procesar_login.php -->
       <form id="loginForm" action="procesar_login.php" method="post" novalidate>
+        <input type="hidden" name="csrf_2fa" value="<?= htmlspecialchars($csrf2fa, ENT_QUOTES, 'UTF-8') ?>">
         <div class="form-group">
-          <label for="username">Usuario</label>
+          <label for="username">Correo electrónico o usuario</label>
           <div class="input-with-icon">
             <i class="fa-regular fa-envelope input-icon"></i>
-            <input type="text" id="username" name="username" placeholder="Nombre de usuario" required>
+            <input type="text" id="username" name="username" placeholder="Correo o nombre de usuario" autocomplete="username" required>
           </div>
         </div>
 
@@ -80,7 +83,10 @@ if (!empty($_SESSION['logged_in']) && $_SESSION['logged_in'] === true) {
       invalid_credentials: 'Usuario o contraseña incorrectos.',
       inactive: 'Tu usuario está inactivo. Contacta al administrador.',
       method_not_allowed: 'Método no permitido.',
-      server_error: 'Ocurrió un error. Intente nuevamente.'
+      server_error: 'Ocurrió un error. Intente nuevamente.',
+      verification_expired: 'La verificación terminó. Inicia sesión nuevamente.',
+      correo_requerido: 'Tu cuenta necesita un correo válido para iniciar sesión. Contacta con administración para confirmar tu identidad y actualizarlo.',
+      too_many_attempts: 'Demasiados intentos. Intenta nuevamente más tarde.'
     };
 
     box.textContent = map[e] || 'Ocurrió un error.';

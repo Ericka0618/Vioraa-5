@@ -3,6 +3,7 @@ session_start();
 
 // Conexión a la base de datos VIORA
 require_once '../conf/conexion.php';
+require_once __DIR__ . '/../conf/seguridad_politica.php';
 
 // Activar excepciones de MySQLi
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
@@ -66,7 +67,7 @@ if (
 }
 
 // Validar correo electrónico
-if (!filter_var($correo, FILTER_VALIDATE_EMAIL)) {
+if (!viora_2fa_correo_valido($correo)) {
     mostrarError("Introduce un correo electrónico válido.");
 }
 
