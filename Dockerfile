@@ -1,3 +1,8 @@
+FROM composer:2 AS mail-dependencies
+WORKDIR /app
+COPY Viora/conf/composer.json Viora/conf/composer.lock ./
+RUN composer install --no-dev --prefer-dist --no-interaction --no-progress --optimize-autoloader
+
 FROM php:8.3-apache-bookworm
 WORKDIR /var/www/html
 RUN apt-get update && apt-get install -y --no-install-recommends curl ca-certificates libcurl4-openssl-dev libonig-dev libzip-dev libpng-dev libjpeg62-turbo-dev libfreetype6-dev libxml2-dev \
@@ -10,6 +15,7 @@ COPY apache-config.conf /etc/apache2/sites-available/000-default.conf
 COPY php.ini /usr/local/etc/php/conf.d/custom.ini
 COPY deployment/runtime.php deployment/mysql-session.php /etc/viora/
 COPY Viora/ /var/www/html/
+COPY --from=mail-dependencies /app/vendor/ /var/www/html/conf/vendor/
 RUN mkdir -p /var/www/html/uploads/apartamentos /var/www/viora_documentos_privados \
  && chown -R www-data:www-data /var/www/html/uploads /var/www/viora_documentos_privados
 EXPOSE 8080

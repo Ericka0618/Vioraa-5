@@ -13,6 +13,31 @@ steps:
   - -euc
   - "image=\"${_REGION}-docker.pkg.dev/$PROJECT_ID/viora/web:${_IMAGE_TAG}\"\ndocker run --rm --entrypoint php \"$$image\" -r 'foreach ([\"mysqli\",\"pdo_mysql\",\"mbstring\",\"curl\",\"zip\",\"gd\",\"dom\",\"fileinfo\"] as $$e) { if (!extension_loaded($$e)) { fwrite(STDERR, $$e); exit(1); } }'\ndocker run --rm --entrypoint sh \"$$image\" -c 'find /var/www/html /etc/viora -name \"*.php\" -exec php -l {} \\; > /tmp/lint.log; if grep -E \"(Parse error|Errors parsing)\" /tmp/lint.log; then exit 1; fi; apache2ctl -t'\ndocker run -d --name viora-check \"$$image\"\ntrap 'docker rm -f viora-check >/dev/null' EXIT\nfor attempt in $$(seq 1 30); do\n  if docker exec viora-check curl -fsS http://localhost:8080/healthz.php; then exit 0; fi\n  sleep 1\ndone\nexit 1\n"
 - name: gcr.io/cloud-builders/docker
+  id: verify-2fa
+  entrypoint: bash
+  args:
+  - -euc
+  - |
+    image="${_REGION}-docker.pkg.dev/$PROJECT_ID/viora/web:${_IMAGE_TAG}"
+    docker run --rm --entrypoint sh "$$image" -ec '
+      cd /var/www/html
+      for file in configuracion/seguridad.php login/verificar_2fa.php login/seguridad_2fa.js estilos/seguridad.css conf/seguridad_2fa.php conf/seguridad_2fa_formulario.php conf/seguridad_correo.php conf/sesion_autenticada.php conf/vendor/autoload.php; do
+        test -s "$$file" || { echo "Missing: $$file"; exit 1; }
+      done
+      php -r "require \"conf/vendor/autoload.php\"; exit(class_exists(\"PHPMailer\\\\PHPMailer\\\\PHPMailer\") ? 0 : 1);"
+    '
+    docker run -d --name viora-2fa-check "$$image"
+    trap 'docker rm -f viora-2fa-check >/dev/null' EXIT
+    for attempt in $$(seq 1 30); do
+      if docker exec viora-2fa-check curl -fsS http://localhost:8080/healthz.php; then break; fi
+      sleep 1
+    done
+    for route in configuracion/seguridad.php login/verificar_2fa.php; do
+      result=$$(docker exec viora-2fa-check curl -sS -o /dev/null -w '%{http_code} %{redirect_url}' "http://localhost:8080/$$route")
+      test "$$result" = "302 http://localhost:8080/login/login.php"
+    done
+    test "$$(docker exec viora-2fa-check curl -sS -o /dev/null -w '%{http_code}' http://localhost:8080/conf/vendor/autoload.php)" = 403
+- name: gcr.io/cloud-builders/docker
   id: push
   args:
   - push

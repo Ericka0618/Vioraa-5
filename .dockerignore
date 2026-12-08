@@ -47,6 +47,7 @@ package-lock.json
 
 # Composer
 composer.lock
+!Viora/conf/composer.lock
 vendor/
 
 # Tests
@@ -66,3 +67,5 @@ Viora/uploads/**
 gha-creds-*.json
 .env*
 deployment/manuales/
+deployment/2fa-evidencias/
+deployment/VIORA-2FA.pdf

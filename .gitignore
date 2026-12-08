@@ -26,6 +26,8 @@ debug.log
 /vendor/
 node_modules/
 composer.lock
+!Viora/conf/composer.lock
+/Viora/conf/vendor/
 
 # Cache and temporary
 .cache/
@@ -58,6 +60,9 @@ application_default_credentials.json
 
 # Database
 *.sql
+!deployment/2fa-up.sql
+!deployment/2fa-down.sql
+!deployment/2fa-obligatoria.sql
 !Viora/conf/integraciones.sql
 !bd/viora.sql
 

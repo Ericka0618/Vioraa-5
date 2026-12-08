@@ -1,8 +1,8 @@
-
 <?php
 session_start();
 require_once '../conf/conexion.php';
 require_once __DIR__ . '/../conf/require_admin.php';
+require_once __DIR__ . '/../conf/seguridad_politica.php';
 
 if (empty($_SESSION['logged_in']) || $_SESSION['logged_in'] !== true) {
     header('Location: ../login/login.php');
@@ -12,6 +12,7 @@ if (empty($_SESSION['logged_in']) || $_SESSION['logged_in'] !== true) {
 $nombre = $_SESSION['nombre_usuario'] ?? 'Usuario';
 $usuario = $_SESSION['usuario'] ?? '';
 $menuActivo = 'clientes';
+$configuracionCsrf = $_SESSION['configuracion_csrf'] ??= bin2hex(random_bytes(32));
 
 function esc($valor) {
     return htmlspecialchars(
@@ -32,6 +33,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' &&
     ($_POST['ajax'] ?? '') === '1') {
 
     header('Content-Type: application/json; charset=utf-8');
+    if (!hash_equals($configuracionCsrf, (string)($_SERVER['HTTP_X_CSRF_TOKEN'] ?? ''))) {
+        http_response_code(403);
+        exit('{"ok":false,"error":"Solicitud no válida."}');
+    }
 
     try {
 
@@ -688,6 +693,7 @@ async function enviar(fd) {
 
     const response = await fetch('clientes.php', {
         method: 'POST',
+        headers: {'X-CSRF-Token': <?= json_encode($configuracionCsrf) ?>},
         body: fd
     });
 
