@@ -19,3 +19,5 @@ gha-creds-*.json
 deployment/manuales/
 deployment/2fa-evidencias/
 deployment/VIORA-2FA.pdf
+
+/Python/
