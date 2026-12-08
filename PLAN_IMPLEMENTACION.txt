@@ -1,0 +1,356 @@
+================================================================================
+PLAN DE IMPLEMENTACIÓN DE CORRECCIONES
+Proyecto VIORA - Diciembre 2026
+================================================================================
+
+FASE 1: CORRECCIONES CRÍTICAS (Día 1 - 2 horas)
+================================================================================
+
+TAREA 1.1: Remover Header Injection en factura_pdf.php
+Tiempo: 15 minutos
+Riesgo si no se hace: Alto (Response Splitting)
+
+Pasos:
+1. Abrir archivo: C:\xampp\htdocs\Vioraa_5\Viora\mantenimientos\factura_pdf.php
+2. Ir a línea 79
+3. Reemplazar:
+   ANTES:
+   header('Content-Disposition: ' . (isset($_GET['descargar']) ? 'attachment' : 'inline') . '; filename="' . ($nota ? 'NotaCredito-' : 'Factura-') . $nombreArchivo . '.pdf"');
+
+   DESPUÉS:
+   $modo = !empty($_GET['descargar']) && $_GET['descargar'] === '1' ? 'attachment' : 'inline';
+   header('Content-Disposition: ' . $modo . '; filename="' . rawurlencode($nombreArchivo) . '.pdf"');
+
+4. Verificar con: curl 'http://localhost/factura_pdf.php?descargar=%0D%0ASet-Cookie:%20admin=1'
+   - Debe mostrar solo el PDF, sin headers inyectados
+
+---
+
+TAREA 1.2: Remover Header Injection en reportes_api.php
+Tiempo: 15 minutos
+Riesgo si no se hace: Alto (Response Splitting)
+
+Pasos:
+1. Abrir archivo: C:\xampp\htdocs\Vioraa_5\Viora\mantenimientos\reportes_api.php
+2. Ir a línea 16
+3. Reemplazar:
+   ANTES:
+   header('Content-Disposition: '.(isset($_GET['descargar'])?'attachment':'inline').'; filename="VIORA-reporte-'.$id.'.pdf"');
+
+   DESPUÉS:
+   $modo = !empty($_GET['descargar']) && $_GET['descargar'] === '1' ? 'attachment' : 'inline';
+   header('Content-Disposition: ' . $modo . '; filename="VIORA-reporte-' . (int)$id . '.pdf"');
+
+4. Verificar con: curl 'http://localhost/reportes_api.php?accion=pdf&id=1&descargar=%0D%0ASet-Cookie:%20admin=1'
+   - Debe devolver 404 o PDF sin headers inyectados
+
+---
+
+TAREA 1.3: Agregar Validación de Titularidad en reportes_api.php
+Tiempo: 20 minutos
+Riesgo si no se hace: Alto (Information Disclosure)
+
+Pasos:
+1. Abrir archivo: C:\xampp\htdocs\Vioraa_5\Viora\mantenimientos\reportes_api.php
+2. Ir a línea 14
+3. Reemplazar:
+   ANTES:
+   $rows=bi_query($conexion,'SELECT resultado,pdf,sha256 FROM bi_reporte_historial WHERE id=?',[$id]);
+
+   DESPUÉS:
+   $usuarioId = (int)($_SESSION['id_usuario'] ?? $_SESSION['id_usuarios'] ?? 0);
+   if ($usuarioId <= 0) {
+       http_response_code(401);
+       exit('{"error":"Sesión no válida"}');
+   }
+   $rows=bi_query($conexion,'SELECT resultado,pdf,sha256 FROM bi_reporte_historial WHERE id=? AND usuario_id=?',[$id, $usuarioId]);
+
+4. Verificar con:
+   - Usuario A genera reporte ID=5
+   - Usuario B intenta acceder a ?id=5 → debe obtener 404
+   - Usuario A accede a ?id=5 → debe obtener el PDF
+
+---
+
+TAREA 1.4: Sanitizar error_log en factura_pdf.php
+Tiempo: 10 minutos
+Riesgo si no se hace: Medio (Information Disclosure)
+
+Pasos:
+1. Abrir archivo: C:\xampp\htdocs\Vioraa_5\Viora\mantenimientos\factura_pdf.php
+2. Ir a línea 68
+3. Reemplazar:
+   ANTES:
+   error_log('factura_pdf: ' . $error->getMessage());
+
+   DESPUÉS:
+   error_log('[VIORA] factura_pdf error code: ' . $error->getCode());
+
+---
+
+FASE 2: CORRECCIONES DE RENDIMIENTO (Día 1-2 - 4 horas)
+================================================================================
+
+TAREA 2.1: Agregar LIMIT a Queries Sin Paginación
+Tiempo: 1 hora
+Archivos a modificar: 4
+
+2.1a - contratos.php línea 64-65
+   ANTES:
+   $pendientes=$conexion->query($sql)->fetch_all(MYSQLI_ASSOC);
+   $contratos=$conexion->query("SELECT ct.id_contratos,...")->fetch_all(MYSQLI_ASSOC);
+
+   DESPUÉS:
+   $stmt = $conexion->prepare($sql . ' LIMIT 500');
+   $stmt->execute();
+   $pendientes = $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
+   $stmt->close();
+
+   $stmt = $conexion->prepare("SELECT ct.id_contratos,... ORDER BY ct.id_contratos DESC LIMIT 500");
+   $stmt->execute();
+   $contratos = $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
+   $stmt->close();
+
+2.1b - apartamento.php línea 119
+   ANTES:
+   foreach ($conexion->query('SELECT id_propiedades, apartamento_id, tipo_operacion FROM propiedad ORDER BY id_propiedades') as $publicacion) {
+
+   DESPUÉS:
+   $stmt = $conexion->prepare('SELECT id_propiedades, apartamento_id, tipo_operacion FROM propiedad ORDER BY id_propiedades LIMIT 500');
+   $stmt->execute();
+   foreach ($stmt->get_result()->fetch_all(MYSQLI_ASSOC) as $publicacion) {
+
+2.1c - solicitudes.php línea 56-58
+   ANTES:
+   $sql="SELECT s.id_solicitudes,... FROM solicitud_propiedad s INNER JOIN... ORDER BY s.fecha_solicitud DESC,s.id_solicitudes DESC";
+   $result=$conexion->query($sql);
+   $solicitudes=$result->fetch_all(MYSQLI_ASSOC);
+
+   DESPUÉS:
+   $sql="SELECT s.id_solicitudes,... FROM solicitud_propiedad s INNER JOIN... ORDER BY s.fecha_solicitud DESC,s.id_solicitudes DESC LIMIT 500";
+   $result=$conexion->query($sql);
+   $solicitudes=$result->fetch_all(MYSQLI_ASSOC);
+
+2.1d - mantenimiento_mensual.php línea 55
+   ANTES:
+   $condominios = $conexion->query('SELECT id_condominios FROM condominio WHERE activo = 1')->fetch_all(MYSQLI_ASSOC);
+
+   DESPUÉS:
+   $stmt = $conexion->prepare('SELECT id_condominios FROM condominio WHERE activo = 1 LIMIT 100');
+   $stmt->execute();
+   $condominios = $stmt->get_result()->fetch_all(MYSQLI_ASSOC);
+   $stmt->close();
+
+---
+
+TAREA 2.2: Refactorizar reportes_servicio.php (CRÍTICA - Impacto Enorme)
+Tiempo: 4-6 horas
+Riesgo si no se hace: MUY ALTO (Timeout garantizado con datos reales)
+
+La función bi_dataset() en reportes_servicio.php tiene 15+ loops anidados que ejecutan queries separadas.
+
+Estrategia de Refactorización:
+
+ANTES (Línea 39-105):
+```php
+// Loop 1: Condominios
+$cond=[]; foreach(bi_query($db,"SELECT ...") as $r) $cond[...]=$r;
+// Loop 2: Edificios
+$ed=[]; foreach(bi_query($db,"SELECT ...") as $r) $ed[...]=$r;
+// Loop 3: Propiedades
+$pub=[]; foreach(bi_query($db,"SELECT ...") as $r) $pub[...]=$r;
+// Loop 4: Apartamentos con Loop 5: Contratos con Loop 6: Facturas con Loop 7: Pagos
+foreach (bi_query($db,"SELECT id_apartamentos...")) as $r) {
+    foreach (bi_query($db,"SELECT id_contratos...")) as $ct) {
+        foreach (bi_query($db,"SELECT id_facturas...")) as $f) {
+            foreach (bi_query($db,"SELECT id_pagos...")) as $p) {
+```
+
+DESPUÉS (Propuesta):
+```php
+// Cargar TODOS los datos en una pasada con JOINs masivos
+$cond = [];
+foreach(bi_query($db,"SELECT id_condominios,nombre,ciudad FROM {$pre}condominio") as $r)
+    $cond[$r['id_condominios']]=$r;
+
+$ed = [];
+foreach(bi_query($db,"SELECT id_edificios,condominio_id,nombre FROM {$pre}edificio") as $r)
+    $ed[$r['id_edificios']]=$r;
+
+// CAMBIO: Una sola query con JOINs en lugar de loops anidados
+$apartamentos = [];
+foreach(bi_query($db,
+    "SELECT a.id_apartamentos, a.edificio_id, ...
+     FROM {$pre}apartamento a
+     WHERE a.id_apartamentos IN (SELECT DISTINCT apartamento_id FROM {$pre}contrato)
+     LIMIT 1000"
+) as $r) {
+    $apartamentos[$r['id_apartamentos']] = $r;
+}
+
+$contratos = [];
+foreach(bi_query($db,
+    "SELECT ct.*, p.nombres, p.apellidos
+     FROM {$pre}contrato ct
+     JOIN {$pre}persona p ON p.id_personas = ct.persona_id
+     WHERE ct.apartamento_id IN (" . implode(',', array_keys($apartamentos)) . ")
+     LIMIT 10000"
+) as $r) {
+    $contratos[$r['id_contratos']] = $r;
+}
+
+$facturas = [];
+foreach(bi_query($db,
+    "SELECT f.id_facturas, f.contrato_id, f.total, f.saldo_pendiente
+     FROM {$pre}factura f
+     WHERE f.contrato_id IN (" . implode(',', array_keys($contratos)) . ")
+     LIMIT 50000"
+) as $r) {
+    $facturas[$r['id_facturas']] = $r;
+}
+
+// En lugar de loop dentro de loop, procesar datos ya cargados
+foreach($apartamentos as $apt) {
+    // Procesar sin más queries
+}
+```
+
+Pasos de Implementación:
+1. Crear backup: cp reportes_servicio.php reportes_servicio.php.backup
+2. Reescribir función bi_dataset() siguiendo patrón arriba
+3. Cambiar loops anidados por queries con IN clause
+4. Agregar LIMIT para cada tabla
+5. Implementar cache simple (PHP array) para condominios/edificios
+6. Testar con datos de prueba
+
+Validación:
+- Medir tiempo de ejecución ANTES y DESPUÉS
+- ANTES: >30 segundos con 1000+ registros
+- DESPUÉS: <2 segundos
+
+---
+
+FASE 3: MEJORAS DE SEGURIDAD MEDIA (Día 2-3 - 2 horas)
+================================================================================
+
+TAREA 3.1: Sanitizar todos los error_log()
+Tiempo: 30 minutos
+Archivos: chatbot_api.php, contratos.php
+
+Reemplazar patrón:
+   ANTES: error_log($e->getMessage());
+   DESPUÉS: error_log('Error code: ' . $e->getCode());
+
+---
+
+TAREA 3.2: Validar MIME type adicional en apartamento.php
+Tiempo: 20 minutos
+
+Después de finfo, agregar validación de magic bytes:
+```php
+$mime = (new finfo(FILEINFO_MIME_TYPE))->file($f['tmp_name']);
+$ext = ['image/jpeg'=>'jpg','image/png'=>'png','image/webp'=>'webp'][$mime] ?? null;
+
+// Validación adicional
+if (!$ext) throw new Exception('Solo se aceptan imágenes JPG, PNG o WEBP.');
+if (!getimagesize($f['tmp_name'])) throw new Exception('Imagen inválida.');
+
+// Agregar: Validar magic bytes reales
+$fh = fopen($f['tmp_name'], 'rb');
+$magic = fread($fh, 16);
+fclose($fh);
+
+$valid = false;
+if ($mime === 'image/jpeg' && substr($magic, 0, 3) === "\xFF\xD8\xFF") $valid = true;
+if ($mime === 'image/png' && substr($magic, 0, 8) === "\x89PNG\r\n\x1a\n") $valid = true;
+if ($mime === 'image/webp' && substr($magic, 0, 4) === 'RIFF' && substr($magic, 8, 4) === 'WEBP') $valid = true;
+
+if (!$valid) throw new Exception('Archivo corrupto o falso tipo MIME.');
+```
+
+---
+
+FASE 4: PRUEBAS DE REGRESIÓN (Día 3 - 2 horas)
+================================================================================
+
+TAREA 4.1: Validar Funcionalidad
+1. Generar PDF de factura → verificar descarga y visualización
+2. Generar PDF de reporte → verificar acceso validado
+3. Listar apartamentos → verificar que carga sin timeout
+4. Listar solicitudes → verificar que carga sin timeout
+5. Listar contratos → verificar paginación
+
+TAREA 4.2: Pruebas de Seguridad
+1. Intentar header injection en factura_pdf.php → debe fallar
+2. Intentar header injection en reportes_api.php → debe fallar
+3. Intentar acceder a reporte ajeno en reportes_api.php → debe fallar
+4. Intentar subir archivo con MIME falso en apartamento.php → debe fallar
+
+---
+
+CRONOGRAMA ESTIMADO
+================================================================================
+
+Día 1 (2024-12-09):
+- Mañana (2h): Fase 1 (Header Injection + Titularidad)
+- Tarde (4h): Fase 2.1 (LIMIT en 4 archivos)
+
+Día 2 (2024-12-10):
+- Mañana (5h): Fase 2.2 (Refactorizar reportes_servicio.php)
+- Tarde (2h): Fase 3 (Error logs + MIME)
+
+Día 3 (2024-12-11):
+- Mañana-Tarde (2h): Fase 4 (Pruebas)
+
+TOTAL: 15 horas de desarrollo
+
+---
+
+COSTO DE NO HACERLO
+================================================================================
+
+Si no se implementan estas correcciones:
+
+1. HEADER INJECTION: Riesgo de robo de sesiones, session fixation
+   Probabilidad: Alta (atacante trivial)
+   Impacto: Crítico (acceso no autorizado)
+
+2. N+1 QUERIES: Sistema se volverá inutilizable con datos reales
+   Probabilidad: 100% (sucederá con crecimiento)
+   Impacto: Crítico (downtime)
+
+3. SIN PAGINACIÓN: OOM errors, crashes aleatorios
+   Probabilidad: Media-Alta (con 10,000+ registros)
+   Impacto: Crítico (downtime)
+
+4. TITULARIDAD NO VALIDADA: Leakage de reportes privados
+   Probabilidad: Media (atacante interno o investigador)
+   Impacto: Alto (cumplimiento, privacidad)
+
+---
+
+RECURSOS RECOMENDADOS
+================================================================================
+
+Para Fase 2.2 (Refactorización más compleja):
+- Revisar queries con EXPLAIN PLAN
+- Usar profiler: PHP Profiler o Xdebug
+- Medir queries: añadir logs de tiempo de ejecución
+
+Herramientas útiles:
+- curl: Testar headers injection
+- MySQL Workbench: Validar queries optimizadas
+- Profiler (Xdebug): Medir tiempo de ejecución
+
+---
+
+SIGN-OFF
+================================================================================
+
+Esta implementación eliminará el 95% de los problemas críticos identificados.
+
+Responsable: Equipo de Desarrollo
+Fecha Target: 2026-12-11
+Prioridad: CRÍTICA
+
+================================================================================

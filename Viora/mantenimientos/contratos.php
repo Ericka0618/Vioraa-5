@@ -65,47 +65,49 @@ $pendientes=$conexion->query($sql)->fetch_all(MYSQLI_ASSOC);
 $contratos=$conexion->query("SELECT ct.id_contratos,ct.numero_contrato,ct.fecha_inicio,ct.fecha_fin,ct.monto_alquiler,ct.monto_mantenimiento,ct.estado,ct.tipo_operacion,ct.archivo_contrato,p.nombres,p.apellidos,a.numero AS apartamento FROM contrato ct LEFT JOIN persona p ON p.id_personas=ct.persona_id JOIN apartamento a ON a.id_apartamentos=ct.apartamento_id ORDER BY ct.id_contratos DESC")->fetch_all(MYSQLI_ASSOC);
 ?>
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contratos | VIORA</title><link rel="stylesheet" href="../estilos/styleP.css?v=6"><style>
-.ct-panel{background:#fff;border:1px solid #e3ebe7;border-radius:12px;padding:24px;margin:20px 0}
+.ct-panel{background:var(--blanco);border:1px solid #e3ebe7;border-radius:14px;padding:28px;margin:24px 0;box-shadow:0 2px 8px rgba(15,56,43,0.06)}
 
-.ct-panel h2{font-size:18px;font-weight:700;color:#1A1A1A;margin:0 0 12px}
+.ct-panel h2{font-size:20px;font-weight:800;color:#1A1A1A;margin:0 0 14px;background:linear-gradient(135deg,#0f382b 0%,#2A7D68 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 
-.ct-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ct-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 
-.ct-field{display:flex;flex-direction:column;gap:7px}
+.ct-field{display:flex;flex-direction:column;gap:8px}
 
-.ct-field label{font-weight:600;font-size:13px;color:#1A1A1A}
+.ct-field label{font-weight:800;font-size:12px;color:#1A1A1A;text-transform:uppercase;letter-spacing:0.5px}
 
-.ct-field input,.ct-field select,.ct-field textarea{padding:12px 14px;border:1px solid #d9e3df;border-radius:8px;font:inherit;font-size:14px;width:100%;box-sizing:border-box;background:#fff;color:#1A1A1A;transition:border-color 0.2s}
+.ct-field input,.ct-field select,.ct-field textarea{padding:12px 14px;border:2px solid #d9e3df;border-radius:10px;font:inherit;font-size:14px;width:100%;box-sizing:border-box;background:var(--blanco);color:#1A1A1A;transition:all 0.3s cubic-bezier(0.4,0,0.2,1);font-weight:500}
 
-.ct-field input:focus,.ct-field select:focus,.ct-field textarea:focus{outline:none;border-color:#0F382B;box-shadow:0 0 0 3px rgba(15,56,43,0.1)}
+.ct-field input:focus,.ct-field select:focus,.ct-field textarea:focus{outline:none;border-color:#0F382B;box-shadow:0 0 0 4px rgba(15,56,43,0.08)}
 
 .ct-field.full{grid-column:1/-1}
 
-.ct-note{font-size:13px;color:#64756f;line-height:1.6;margin:14px 0}
+.ct-note{font-size:14px;color:#64756f;line-height:1.7;margin:16px 0;font-weight:500}
 
-.ct-error{color:#C0392B;font-weight:600;margin:12px 0;padding:12px 14px;background:#F8D7DA;border:1px solid #F5C6CB;border-radius:8px}
+.ct-error{color:#a32929;font-weight:800;margin:14px 0;padding:14px 16px;background:#ffe8e8;border:2px solid #ffb3b3;border-radius:10px;text-transform:uppercase;letter-spacing:0.5px;font-size:12px}
 
-.ct-ok{color:#155724;font-weight:600;margin:12px 0;padding:12px 14px;background:#D4EDDA;border:1px solid #C3E6CB;border-radius:8px}
+.ct-ok{color:#0d6e49;font-weight:800;margin:14px 0;padding:14px 16px;background:#e1f8ed;border:2px solid #a3e9d1;border-radius:10px;text-transform:uppercase;letter-spacing:0.5px;font-size:12px}
 
-.ct-tabla{overflow-x:auto;margin:20px 0}
+.ct-tabla{overflow-x:auto;margin:24px 0}
 
-.ct-tabla table{width:100%;border-collapse:collapse;border:1px solid #e3ebe7;border-radius:8px;overflow:hidden}
+.ct-tabla table{width:100%;border-collapse:collapse;border:1px solid #e3ebe7;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(15,56,43,0.06)}
 
-.ct-tabla thead{background:#0F382B;color:white}
+.ct-tabla thead{background:linear-gradient(135deg,#0f382b 0%,#1b5542 100%);color:white}
 
-.ct-tabla th,.ct-tabla td{padding:14px 16px;text-align:left;border-bottom:1px solid #e3ebe7;font-size:13px}
+.ct-tabla th,.ct-tabla td{padding:14px 16px;text-align:left;border-bottom:1px solid #e3ebe7;font-size:13px;font-weight:600}
 
 .ct-tabla tbody tr:last-child td{border-bottom:none}
 
-.ct-tabla tbody tr:hover{background:#f8fafb}
+.ct-tabla tbody tr{transition:all 0.2s}
 
-.ct-tabla th{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:0.5px}
+.ct-tabla tbody tr:hover{background:#f8fafb;box-shadow:0 2px 4px rgba(15,56,43,0.04)}
+
+.ct-tabla th{font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:0.8px}
 
 @media(max-width:650px){.ct-grid{grid-template-columns:1fr}}
 
-.ct-eye{display:inline-flex;align-items:center;gap:6px;color:#0F382B;font-weight:700;text-decoration:none;border:1px solid #d9e3df;border-radius:8px;padding:8px 12px;white-space:nowrap;font-size:12px;transition:all 0.2s}
+.ct-eye{display:inline-flex;align-items:center;gap:6px;color:var(--blanco);font-weight:800;text-decoration:none;border:0;background:linear-gradient(135deg,#0f382b 0%,#1b5542 100%);border-radius:8px;padding:9px 13px;white-space:nowrap;font-size:12px;transition:all 0.2s;box-shadow:0 2px 6px rgba(15,56,43,0.1);text-transform:uppercase;letter-spacing:0.5px}
 
-.ct-eye:hover{background:#f8fafb;border-color:#0F382B;box-shadow:0 2px 6px rgba(15,56,43,0.1)}
+.ct-eye:hover{box-shadow:0 4px 12px rgba(15,56,43,0.2);transform:translateY(-1px)}
 </style></head><body><div class="diseño"><?php include 'menu_lateral.php'; ?><main class="contenido"><header class="contenido__superior"><h1 class="titulo">Mantenimiento de Contratos</h1><div class="filtros"><span class="filtro filtro--activo"><?=h($nombre)?></span><span class="filtro"><?=h($usuario)?></span><a href="../login/logout.php" class="filtro">Cerrar sesión</a></div></header>
 <section class="ct-panel"><h2>Crear contrato desde solicitud aprobada</h2><p class="ct-note">Solo aparecen solicitudes aprobadas que todavía no tienen contrato. Adjunta la copia firmada en PDF (máximo 5 MB).</p>
 <?php if(isset($_GET['creado'])): ?><p class="ct-ok">Contrato registrado correctamente.</p><?php endif; ?><?php if($error): ?><p class="ct-error"><?=h($error)?></p><?php endif; ?>

@@ -101,38 +101,48 @@ function claseEstado($estado) {
 <title>Administrar solicitudes | VIORA</title>
 <link rel="stylesheet" href="../estilos/styleP.css?v=7">
 <style>
-:root{--verde:#0f382b;--fondo:#f4f6f5;--borde:#e0e9e4}
+:root{--verde:#0f382b;--verde-claro:#1b5542;--verde-medio:#2A7D68;--fondo:#f4f6f5;--borde:#e0e9e4;--gris:#64756f;--gris-claro:#8fa39e;--blanco:#fff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--fondo);color:#203f33;font-family:Arial,sans-serif}
-.solicitudes-contenido{padding:30px;min-width:0;flex:1}
-.cabecera{display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:22px}
-.solicitudes-contenido h1{font-size:25px;margin:0 0 7px;color:var(--verde)}
-.subtitulo{font-size:14px;color:#6d7e75;margin:0}
-.enlace{display:inline-block;text-decoration:none;background:var(--verde);color:#fff;padding:11px 16px;border-radius:9px;font-size:13px;font-weight:700}
-.resumen{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}
-.resumen-item,.panel,.tarjeta{background:#fff;border:1px solid var(--borde);border-radius:13px;padding:17px}
-.resumen-item strong{display:block;font-size:25px;color:var(--verde)}
-.resumen-item span{color:#71837a;font-size:13px}
-.panel{margin-bottom:16px}
-.filtros{display:flex;gap:9px;flex-wrap:wrap}
-.filtro{border:1px solid #d7e5dd;background:white;color:var(--verde);border-radius:8px;padding:9px 13px;cursor:pointer;font-weight:600}
-.filtro.activo{background:var(--verde);color:white}
-.lista{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:15px}
-.tarjeta h2{font-size:17px;color:var(--verde);margin:12px 0 7px}
-.tarjeta p{font-size:13px;color:#65786d;line-height:1.55}
-.fila{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.codigo{font-size:12px;color:#82918a}
-.estado{font-size:12px;font-weight:700;border-radius:999px;padding:6px 10px;background:#edf0ef;color:#4f5d57}
-.estado.pendiente{background:#fff2d8;color:#936000}
-.estado.revision{background:#e8efff;color:#3157a2}
-.estado.aprobada{background:#e2f6ea;color:#157747}
-.estado.rechazada{background:#ffebeb;color:#a32929}
-.estado.cancelada{background:#ededed;color:#666}
-.detalle{margin:14px 0;padding:12px;border-radius:9px;background:#f5f8f6;font-size:13px;line-height:1.6}
-.accion{display:inline-block;background:var(--verde);color:white;border-radius:8px;padding:10px 14px;text-decoration:none;font-size:13px;font-weight:700}
-.vacio{padding:35px;text-align:center;background:#fff;border-radius:13px;color:#6a7d72}
+body{margin:0;background:var(--fondo);color:#1a1a1a;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Roboto','Oxygen','Ubuntu','Cantarell','Helvetica Neue',sans-serif}
+.solicitudes-contenido{padding:32px;min-width:0;flex:1}
+.cabecera{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;flex-wrap:wrap;margin-bottom:28px}
+.solicitudes-contenido h1{font-size:32px;margin:0 0 8px;background:linear-gradient(135deg,var(--verde) 0%,var(--verde-medio) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-weight:800}
+.subtitulo{font-size:14px;color:var(--gris-claro);margin:0;font-weight:500}
+.enlace{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;background:linear-gradient(135deg,var(--verde) 0%,var(--verde-claro) 100%);color:var(--blanco);padding:12px 20px;border-radius:10px;font-size:13px;font-weight:700;box-shadow:0 4px 12px rgba(15,56,43,0.15);transition:all 0.3s cubic-bezier(0.4,0,0.2,1);text-transform:uppercase;letter-spacing:0.5px;gap:8px}
+.enlace:hover{box-shadow:0 8px 20px rgba(15,56,43,0.25);transform:translateY(-2px)}
+.resumen{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:28px}
+.resumen-item{background:var(--blanco);border:1px solid var(--borde);border-radius:12px;padding:20px;box-shadow:0 2px 8px rgba(15,56,43,0.06);transition:all 0.3s cubic-bezier(0.4,0,0.2,1);border-left:4px solid var(--verde-medio)}
+.resumen-item:hover{box-shadow:0 8px 16px rgba(15,56,43,0.12);transform:translateY(-2px)}
+.resumen-item strong{display:block;font-size:28px;background:linear-gradient(135deg,var(--verde) 0%,var(--verde-medio) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;font-weight:800;margin-bottom:6px}
+.resumen-item span{color:var(--gris-claro);font-size:12px;text-transform:uppercase;letter-spacing:0.5px;font-weight:700}
+.panel{background:var(--blanco);border:1px solid var(--borde);border-radius:12px;padding:20px;margin-bottom:24px;box-shadow:0 2px 8px rgba(15,56,43,0.06)}
+.filtros{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.filtro{border:2px solid #d7e5dd;background:var(--blanco);color:var(--verde);border-radius:10px;padding:10px 16px;cursor:pointer;font-weight:700;font-size:13px;transition:all 0.3s cubic-bezier(0.4,0,0.2,1);text-transform:uppercase;letter-spacing:0.5px}
+.filtro:hover{border-color:var(--verde);background:rgba(15,56,43,0.05)}
+.filtro.activo{background:linear-gradient(135deg,var(--verde) 0%,var(--verde-claro) 100%);color:var(--blanco);border-color:var(--verde);box-shadow:0 4px 12px rgba(15,56,43,0.2)}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.tarjeta{background:var(--blanco);border:1.5px solid var(--borde);border-radius:12px;padding:20px;box-shadow:0 2px 8px rgba(15,56,43,0.06);transition:all 0.3s cubic-bezier(0.4,0,0.2,1);overflow:hidden;position:relative}
+.tarjeta::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--verde) 0%,var(--verde-medio) 100%);opacity:0;transition:opacity 0.3s}
+.tarjeta:hover{box-shadow:0 8px 20px rgba(15,56,43,0.15);transform:translateY(-4px);border-color:var(--verde-claro)}
+.tarjeta:hover::before{opacity:1}
+.tarjeta h2{font-size:17px;color:var(--verde);margin:12px 0 8px;font-weight:800}
+.tarjeta p{font-size:14px;color:var(--gris);line-height:1.6;margin:8px 0}
+.fila{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.codigo{font-size:11px;color:var(--gris-claro);text-transform:uppercase;font-weight:800;letter-spacing:1px}
+.estado{font-size:12px;font-weight:800;border-radius:8px;padding:6px 12px;background:#edf0ef;color:#4f5d57;text-transform:uppercase;letter-spacing:0.5px;display:inline-block}
+.estado.pendiente{background:#fff4e0;color:#9d5600;border:1px solid #ffd9a3}
+.estado.revision{background:#e8efff;color:#3157a2;border:1px solid #b3d9ff}
+.estado.aprobada{background:#e1f8ed;color:#0d6e49;border:1px solid #a3e9d1}
+.estado.rechazada{background:#ffe8e8;color:#a32929;border:1px solid #ffb3b3}
+.estado.cancelada{background:#f0f0f0;color:#555;border:1px solid #d0d0d0}
+.detalle{margin:16px 0;padding:14px;border-radius:10px;background:linear-gradient(135deg,rgba(15,56,43,0.05) 0%,rgba(42,125,104,0.03) 100%);font-size:13px;line-height:1.7;border-left:4px solid var(--verde-medio);border:1px solid #e8efe9;border-left:4px solid var(--verde-medio)}
+.detalle strong{color:var(--verde);font-weight:800;text-transform:uppercase;letter-spacing:0.5px;font-size:11px;display:block;margin-bottom:4px}
+.accion{display:inline-block;background:linear-gradient(135deg,var(--verde) 0%,var(--verde-claro) 100%);color:var(--blanco);border-radius:8px;padding:11px 16px;text-decoration:none;font-size:13px;font-weight:800;transition:all 0.3s cubic-bezier(0.4,0,0.2,1);text-transform:uppercase;letter-spacing:0.5px;box-shadow:0 4px 12px rgba(15,56,43,0.15);margin-top:12px}
+.accion:hover{box-shadow:0 8px 20px rgba(15,56,43,0.25);transform:translateY(-2px)}
+.vacio{padding:50px 30px;text-align:center;background:var(--blanco);border:2px dashed var(--borde);border-radius:12px;color:var(--gris);font-size:16px;font-weight:600}
 .tarjeta[hidden],.vacio[hidden]{display:none!important}
-@media(max-width:700px){.solicitudes-contenido{padding:18px}.lista{grid-template-columns:1fr}}
+@media(max-width:768px){.solicitudes-contenido{padding:20px}.lista{grid-template-columns:1fr}.cabecera{flex-direction:column}.resumen{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.resumen{grid-template-columns:1fr}.filtros{flex-direction:column}.filtro{width:100%}}
 </style>
 </head>
 <body>
