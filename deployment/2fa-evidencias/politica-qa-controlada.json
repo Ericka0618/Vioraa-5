@@ -1,0 +1,8 @@
+{
+  "alerta_principal_aceptada_por_gmail": true,
+  "sesion_anterior_rechazada": true,
+  "codigo_controlado_aceptado_y_consumido": true,
+  "desactivacion_rechazada": true,
+  "correo_eliminado_mantiene_vinculo": true,
+  "logout_y_pantalla_protegida": true
+}

@@ -1,0 +1,40 @@
+{
+  "proyecto": "viora-514300",
+  "numero": "1055595302579",
+  "consultado_utc": "2026-12-08T01:50:38.332220+00:00",
+  "secretos": {
+    "viora-smtp-user": {
+      "version_1_http": 200,
+      "estado_version_1": "ENABLED",
+      "list_http": 200,
+      "versiones": [
+        {
+          "numero": "1",
+          "estado": "ENABLED"
+        }
+      ]
+    },
+    "viora-smtp-password": {
+      "version_1_http": 200,
+      "estado_version_1": "ENABLED",
+      "list_http": 200,
+      "versiones": [
+        {
+          "numero": "1",
+          "estado": "ENABLED"
+        }
+      ]
+    },
+    "viora-2fa-key": {
+      "version_1_http": 200,
+      "estado_version_1": "ENABLED",
+      "list_http": 200,
+      "versiones": [
+        {
+          "numero": "1",
+          "estado": "ENABLED"
+        }
+      ]
+    }
+  }
+}

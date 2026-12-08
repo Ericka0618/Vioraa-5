@@ -1,0 +1,17 @@
+{
+  "revision": "viora-2fa-obligatoria",
+  "roles": {
+    "Administrador": {
+      "id_temporal": 25,
+      "sin_inscripcion_previa": true,
+      "desafio_real_automatico": true
+    },
+    "Cliente": {
+      "id_temporal": 26,
+      "sin_inscripcion_previa": true,
+      "desafio_real_automatico": true
+    }
+  },
+  "cuenta_principal_confirmada": 1,
+  "utc": "2026-12-08T03:32:12.595476+00:00"
+}

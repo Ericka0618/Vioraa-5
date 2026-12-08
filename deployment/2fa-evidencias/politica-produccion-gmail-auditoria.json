@@ -1,0 +1,166 @@
+{
+  "Administrador": {
+    "smtp_aceptados": 2,
+    "desafios_por_estado": {
+      "usado": 2
+    },
+    "cuenta_activa": false,
+    "eventos": [
+      {
+        "modulo": "Seguridad",
+        "accion": "Solicitar c\u00f3digo 2FA",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Seguridad",
+        "accion": "Verificar c\u00f3digo 2FA",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Seguridad",
+        "accion": "Vincular correo 2FA",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Autenticaci\u00f3n",
+        "accion": "Inicio de sesi\u00f3n",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "IA",
+        "accion": "Crear",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "IA",
+        "accion": "Procesar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Seguridad",
+        "accion": "Solicitar c\u00f3digo 2FA",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Seguridad",
+        "accion": "Verificar c\u00f3digo 2FA",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Autenticaci\u00f3n",
+        "accion": "Inicio de sesi\u00f3n",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Operaciones",
+        "accion": "Procesar",
+        "estado": "Fallida"
+      },
+      {
+        "modulo": "Usuarios",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Configuraci\u00f3n",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Auditor\u00eda",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Clientes",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Reportes",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Propiedades",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Solicitudes",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Contratos",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Mantenimiento",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Facturaci\u00f3n",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Cuentas por cobrar",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Autenticaci\u00f3n",
+        "accion": "Cierre de sesi\u00f3n",
+        "estado": "Exitosa"
+      }
+    ]
+  },
+  "Cliente": {
+    "smtp_aceptados": 1,
+    "desafios_por_estado": {
+      "usado": 1
+    },
+    "cuenta_activa": false,
+    "eventos": [
+      {
+        "modulo": "Seguridad",
+        "accion": "Solicitar c\u00f3digo 2FA",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Seguridad",
+        "accion": "Verificar c\u00f3digo 2FA",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Seguridad",
+        "accion": "Vincular correo 2FA",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Autenticaci\u00f3n",
+        "accion": "Inicio de sesi\u00f3n",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "Propiedades",
+        "accion": "Consultar",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "IA",
+        "accion": "Crear",
+        "estado": "Exitosa"
+      },
+      {
+        "modulo": "IA",
+        "accion": "Procesar",
+        "estado": "Exitosa"
+      }
+    ]
+  },
+  "principal_desafios_login": 0
+}

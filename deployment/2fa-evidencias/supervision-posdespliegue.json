@@ -1,0 +1,11 @@
+{
+  "revision": "viora-2fa-final",
+  "trafico": 100,
+  "etiquetas_activas": false,
+  "emision_fiscal_habilitada": false,
+  "5xx_ultimos_20_minutos": 0,
+  "seguridad_anonima_http": 302,
+  "destino": "../login/login.php",
+  "seguridad_al_seguir_redireccion_http": 200,
+  "utc": "2026-12-08T02:50:06.966744+00:00"
+}

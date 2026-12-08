@@ -1,0 +1,12 @@
+{
+  "trafico_publico": {
+    "viora-00036-hem": 100
+  },
+  "revision_validada": "viora-2fa-final",
+  "errores_http_5xx_registrados_en_30_min": 0,
+  "http_publico": {
+    "/healthz.php": 200,
+    "/login/login.php": 200,
+    "/configuracion/seguridad.php": 404
+  }
+}

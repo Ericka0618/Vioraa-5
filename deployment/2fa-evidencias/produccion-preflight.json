@@ -1,0 +1,20 @@
+{
+  "imagen": "us-central1-docker.pkg.dev/viora-514300/viora/web@sha256:4645f5d267c57bc9ff8249c1f030ffd4a73ca37a1ff3a46464e9ba76da74dc7c",
+  "revision_preflight": "viora-2fa-preflight",
+  "estado": "True",
+  "trafico_publico": [
+    {
+      "revision": "viora-00036-hem",
+      "porcentaje": 100
+    }
+  ],
+  "configuracion_heredada_verificada": true,
+  "secreto_hmac": "viora-production-2fa-key:1",
+  "respaldo": {
+    "id": "1796692608544",
+    "estado": "SUCCESSFUL",
+    "fin_utc": "2026-12-08T01:18:09.760Z"
+  },
+  "migracion_aplicada": false,
+  "smtp_configurado": false
+}

@@ -1,0 +1,25 @@
+{
+  "produccion": "https://viora-1055595302579.us-central1.run.app",
+  "revision": "viora-2fa-final",
+  "roles": {
+    "Administrador": [
+      "Inicio normal, 2FA desactivada por defecto y 12 rutas verificadas",
+      "Gemini real respondió HTTP 200 y el historial persistió",
+      "Gmail aceptó el correo de activación en producción",
+      "Activación con código real recibido en producción",
+      "Acceso bloqueado hasta el segundo factor; Gmail aceptó el código de inicio"
+    ],
+    "Cliente": [
+      "Inicio normal, 2FA desactivada por defecto y 8 rutas verificadas",
+      "Gemini real respondió HTTP 200 y el historial persistió",
+      "Gmail aceptó el correo de activación en producción",
+      "Ventana cerrada antes de completar esta prueba",
+      "Inicio normal, 2FA desactivada por defecto y 8 rutas verificadas",
+      "Gemini real respondió HTTP 200 y el historial persistió",
+      "Gmail aceptó el correo de activación en producción",
+      "Activación con código real recibido en producción",
+      "Acceso bloqueado hasta el segundo factor; Gmail aceptó el código de inicio"
+    ]
+  },
+  "utc": "2026-12-08T02:50:56.298901+00:00"
+}

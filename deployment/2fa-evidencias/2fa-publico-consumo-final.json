@@ -1,0 +1,17 @@
+{
+  "revision": "viora-2fa-final",
+  "recepcion_y_acceso_verificados": {
+    "Administrador": {
+      "codigos_de_activacion_consumidos": 1,
+      "codigos_de_acceso_consumidos": 1,
+      "inicios_autorizados_auditados": 2
+    },
+    "Cliente": {
+      "codigos_de_activacion_consumidos": 1,
+      "codigos_de_acceso_consumidos": 1,
+      "inicios_autorizados_auditados": 2
+    }
+  },
+  "cuentas_sinteticas_desactivadas": true,
+  "utc": "2026-12-08T02:54:14.081407+00:00"
+}

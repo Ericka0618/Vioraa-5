@@ -1,0 +1,54 @@
+.seguridad-login {
+    min-height: 560px;
+    height: auto;
+    max-width: calc(100% - 32px);
+    margin: 16px auto;
+}
+.seguridad-login .login-panel { padding: 32px; }
+.seguridad-cuenta .ayuda-panel { max-width: 40rem; }
+.seguridad-cuenta h3 { margin-top: 1rem; }
+.seguridad-estado { display: grid; grid-template-columns: auto 1fr; gap: .5rem 1.25rem; margin: 1rem 0; }
+.seguridad-estado dt { font-weight: bold; }
+.seguridad-estado dd { margin: 0; }
+.seguridad-destino { font-weight: bold; overflow-wrap: anywhere; margin: .75rem 0; }
+.seguridad-tiempo { margin: .75rem 0; }
+.seguridad-form { max-width: 24rem; margin: .75rem 0; }
+.seguridad-form label { display: block; font-weight: bold; margin-bottom: .35rem; }
+.seguridad-form input {
+    width: 100%;
+    padding: .65rem .75rem;
+    border: 1px solid #87988e;
+    border-radius: 6px;
+    color: #0f382b;
+    font: inherit;
+}
+.seguridad-form input[name=codigo] { letter-spacing: .3em; font-variant-numeric: tabular-nums; }
+.seguridad-cuenta .btn-login {
+    background: #0f382b;
+    color: white;
+    padding: .7rem 1.1rem;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+.seguridad-reenvio { display: flex; flex-wrap: wrap; gap: .3rem .7rem; align-items: center; }
+.seguridad-enlace {
+    padding: .5rem 0;
+    background: transparent;
+    border: 0;
+    color: #0f382b;
+    text-decoration: underline;
+    font: inherit;
+    cursor: pointer;
+}
+.seguridad-form button:disabled, .seguridad-enlace:disabled { opacity: .65; cursor: default; }
+.seguridad-aviso { padding: .7rem .8rem; margin: .75rem 0; border-radius: 6px; background: #fcebea; color: #7a211a; }
+.seguridad-aviso-exito { background: #e7f3ed; color: #0f382b; }
+@media (max-width: 700px) {
+    .seguridad-login { min-height: 0; }
+    .seguridad-login .info-panel { display: none; }
+    .seguridad-login .login-panel { padding: 24px; }
+    .seguridad-estado { grid-template-columns: 1fr; gap: .25rem; }
+    .seguridad-estado dd + dt { margin-top: .5rem; }
+}

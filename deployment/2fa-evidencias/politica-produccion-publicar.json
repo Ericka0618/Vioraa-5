@@ -1,0 +1,18 @@
+{
+  "revision": "viora-2fa-obligatoria",
+  "tr\u00e1fico": {
+    "viora-2fa-obligatoria": 100
+  },
+  "url": "https://viora-6ikx2ezlba-uc.a.run.app",
+  "pruebas": {
+    "/healthz.php": 200,
+    "/login/login.php": 200,
+    "/login/registro.php": 200,
+    "/configuracion/seguridad.php": 302,
+    "/login/verificar_2fa.php": 302,
+    "/configuracion/usuarios.php": 302,
+    "/mantenimientos/catalogo.php": 302
+  },
+  "etiquetas_publicas": 0,
+  "utc": "2026-12-08T03:28:47.351419+00:00"
+}

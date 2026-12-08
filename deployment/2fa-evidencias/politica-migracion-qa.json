@@ -1,0 +1,12 @@
+{
+  "base": "viora_audit_qa",
+  "respaldo": "1796699862447",
+  "respaldo_confirmado": true,
+  "columnas_aditivas": [
+    "usuario_2fa.correo_vinculado",
+    "usuario_2fa_ip.admin_fallos",
+    "usuario_2fa_ip.admin_ultimo"
+  ],
+  "enum_ampliado": true,
+  "utc": "2026-12-08T03:21:47.365574+00:00"
+}

@@ -1,0 +1,23 @@
+{
+  "id_temporal": 25,
+  "rol": "Administrador",
+  "acceso_directo_bloqueado_antes_de_verificar": true,
+  "codigo_extraido_del_buzon_real_y_aceptado": true,
+  "desactivacion_rechazada_con_csrf_valido": true,
+  "modulos_http": {
+    "login/principal.php": 200,
+    "configuracion/usuarios.php": 200,
+    "configuracion/roles.php": 200,
+    "configuracion/auditoria.php": 200,
+    "mantenimientos/clientes.php": 200,
+    "mantenimientos/reportes.php": 200,
+    "mantenimientos/apartamento.php": 200,
+    "mantenimientos/solicitudes.php": 200,
+    "mantenimientos/contratos.php": 200,
+    "mantenimientos/reparaciones.php": 200,
+    "mantenimientos/consulta_facturas.php": 200,
+    "mantenimientos/consulta_cobros.php": 200
+  },
+  "logout": true,
+  "consumo_confirmado_cloud_sql": true
+}

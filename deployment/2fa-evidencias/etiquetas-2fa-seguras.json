@@ -1,0 +1,61 @@
+{
+  "revision_publica": "viora-2fa-final",
+  "trafico": 100,
+  "etiquetas_anteriores_retiradas": [
+    {
+      "etiqueta": "chatbot-review",
+      "revision": "viora-00004-moh",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "paypal-review",
+      "revision": "viora-00006-gis",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "monthly-review",
+      "revision": "viora-00009-vav",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "billing-clients-review",
+      "revision": "viora-00011-yeg",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "invoices-review",
+      "revision": "viora-00015-hik",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "invoice-hotfix-review",
+      "revision": "viora-00018-tuy",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "csrf-billing-review",
+      "revision": "viora-00021-rok",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "bi-review",
+      "revision": "viora-00027-viz",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "audit-review",
+      "revision": "viora-00029-jek",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "trazabilidad-admin-review",
+      "revision": "viora-00033-xot",
+      "http_al_retirar": 404
+    },
+    {
+      "etiqueta": "manuales-review",
+      "revision": "viora-00036-hem",
+      "http_al_retirar": 404
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "PayPal Sandbox OAuth y plan activo": {
+    "resultado": "OK",
+    "plan_activo": true
+  },
+  "PayPal Sandbox real y registro sin cobro": {
+    "resultado": "OK",
+    "proveedor": "APPROVAL_PENDING",
+    "callback": 409,
+    "cuenta": "Pendiente de pago"
+  },
+  "Gemini real con Administrador": {
+    "resultado": "OK",
+    "http": 200,
+    "respuesta_recibida": true,
+    "historial_persistido": true
+  },
+  "Gemini real con Cliente": {
+    "resultado": "OK",
+    "http": 200,
+    "respuesta_recibida": true,
+    "historial_persistido": true
+  },
+  "Proveedor e-CF responde sin emisión": {
+    "resultado": "OK",
+    "http": 200,
+    "alcance": "GET público, sin credenciales y sin comprobantes"
+  }
+}

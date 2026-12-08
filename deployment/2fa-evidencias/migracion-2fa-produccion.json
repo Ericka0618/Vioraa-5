@@ -1,0 +1,15 @@
+{
+  "instancia": "viora-staging-db",
+  "base": "viora_production",
+  "respaldo_confirmado": "1796692608544",
+  "tablas_creadas": [
+    "usuario_2fa",
+    "usuario_2fa_ip",
+    "usuario_2fa_desafio"
+  ],
+  "filas_iniciales_por_tabla": 0,
+  "trafico_sin_cambios": {
+    "viora-00036-hem": 100
+  },
+  "hora_utc": "2026-12-08T02:09:41.343292+00:00"
+}

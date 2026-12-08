@@ -1,0 +1,102 @@
+[
+  {
+    "rol": "Administrador",
+    "prueba": "Inicio con preferencia sin activar",
+    "http": 302
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/login/principal.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/configuracion/seguridad.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/configuracion/auditoria.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/mantenimientos/reportes.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/mantenimientos/consulta_cobros.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/mantenimientos/consulta_facturas.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/mantenimientos/solicitudes.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/mantenimientos/contratos.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "ruta": "/mantenimientos/reparaciones.php",
+    "http": 200
+  },
+  {
+    "rol": "Administrador",
+    "prueba": "Cierre de sesión y acceso posterior denegado",
+    "http": 302
+  },
+  {
+    "rol": "Cliente",
+    "prueba": "Inicio con preferencia sin activar",
+    "http": 302
+  },
+  {
+    "rol": "Cliente",
+    "ruta": "/mantenimientos/catalogo.php",
+    "http": 200
+  },
+  {
+    "rol": "Cliente",
+    "ruta": "/configuracion/seguridad.php",
+    "http": 200
+  },
+  {
+    "rol": "Cliente",
+    "ruta": "/mantenimientos/administrar_solicitudes.php",
+    "http": 200
+  },
+  {
+    "rol": "Cliente",
+    "ruta": "/mantenimientos/mis_facturas.php",
+    "http": 200
+  },
+  {
+    "rol": "Cliente",
+    "ruta": "/mantenimientos/administrar_propiedad.php",
+    "http": 200
+  },
+  {
+    "rol": "Cliente",
+    "ruta": "/mantenimientos/solicitar_reparacion.php",
+    "http": 200
+  },
+  {
+    "rol": "Cliente",
+    "prueba": "Auditoría restringida",
+    "http": 403
+  },
+  {
+    "rol": "Cliente",
+    "prueba": "Cierre de sesión y acceso posterior denegado",
+    "http": 302
+  }
+]

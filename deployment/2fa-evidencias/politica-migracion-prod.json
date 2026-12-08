@@ -1,0 +1,12 @@
+{
+  "base": "viora_production",
+  "respaldo": "1796699649356",
+  "respaldo_confirmado": true,
+  "columnas_aditivas": [
+    "usuario_2fa.correo_vinculado",
+    "usuario_2fa_ip.admin_fallos",
+    "usuario_2fa_ip.admin_ultimo"
+  ],
+  "enum_ampliado": true,
+  "utc": "2026-12-08T03:24:07.577027+00:00"
+}

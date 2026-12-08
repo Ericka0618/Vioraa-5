@@ -1,0 +1,12 @@
+{
+  "ambiente": "sandbox",
+  "consulta_solo_lectura": true,
+  "suscripciones_autorizadas_de_prueba": [
+    {
+      "estado_proveedor": "CANCELLED",
+      "http_proveedor": 200,
+      "pagos_completados_en_60_dias": 0,
+      "ciclo_recurrente_observado": false
+    }
+  ]
+}

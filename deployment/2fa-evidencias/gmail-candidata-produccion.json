@@ -1,0 +1,26 @@
+{
+  "revision": "viora-2fa-gmail-candidate",
+  "ready": true,
+  "imagen": "us-central1-docker.pkg.dev/viora-514300/viora/web@sha256:4645f5d267c57bc9ff8249c1f030ffd4a73ca37a1ff3a46464e9ba76da74dc7c",
+  "referencias_vinculadas": {
+    "VIORA_SMTP_USER": {
+      "key": "1",
+      "name": "viora-smtp-user"
+    },
+    "VIORA_SMTP_FROM": {
+      "key": "1",
+      "name": "viora-smtp-user"
+    },
+    "VIORA_SMTP_PASSWORD": {
+      "key": "1",
+      "name": "viora-smtp-password"
+    },
+    "VIORA_2FA_KEY": {
+      "key": "1",
+      "name": "viora-2fa-key"
+    }
+  },
+  "trafico_publico": {
+    "viora-00036-hem": 100
+  }
+}

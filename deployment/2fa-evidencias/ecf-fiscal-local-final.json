@@ -1,0 +1,146 @@
+{
+  "destination": "127.0.0.1:13308/viora_ecf_qa",
+  "real_provider_called": false,
+  "checks": [
+    {
+      "test": "Anonymous local fiscal query denied",
+      "passed": true
+    },
+    {
+      "test": "QA administrator login succeeds",
+      "passed": true
+    },
+    {
+      "test": "Invoice without CSRF denied",
+      "passed": true
+    },
+    {
+      "test": "Invoice GET denied",
+      "passed": true
+    },
+    {
+      "test": "Actual invoice generation commits in isolated QA",
+      "passed": true
+    },
+    {
+      "test": "Disabled fiscal state after invoice generation",
+      "passed": true
+    },
+    {
+      "test": "Invoice detail and total match existing ITBIS rule",
+      "passed": true
+    },
+    {
+      "test": "Duplicate invoice concepts denied",
+      "passed": true
+    },
+    {
+      "test": "Existing PDF still renders",
+      "passed": true
+    },
+    {
+      "test": "Query identifies local source and no remote claim",
+      "passed": true
+    },
+    {
+      "test": "Disabled E34 returns no issued note",
+      "passed": true
+    },
+    {
+      "test": "Credit note without CSRF denied",
+      "passed": true
+    },
+    {
+      "test": "Fiscal retry without CSRF denied",
+      "passed": true
+    },
+    {
+      "test": "PDF created and persisted automatically",
+      "passed": true
+    },
+    {
+      "test": "Owner automatically sees invoice and sidebar",
+      "passed": true
+    },
+    {
+      "test": "Client cannot access admin consultation",
+      "passed": true
+    },
+    {
+      "test": "Other client cannot see invoice detail",
+      "passed": true
+    },
+    {
+      "test": "Client cannot override owner with query parameters",
+      "passed": true
+    },
+    {
+      "test": "Other client cannot fetch invoice PDF",
+      "passed": true
+    },
+    {
+      "test": "Anonymous cannot fetch invoice PDF",
+      "passed": true
+    },
+    {
+      "test": "Owner can view PDF",
+      "passed": true
+    },
+    {
+      "test": "Owner can download PDF",
+      "passed": true
+    },
+    {
+      "test": "Admin consultation contains invoice",
+      "passed": true
+    },
+    {
+      "test": "Overdue filter finds outstanding invoice",
+      "passed": true
+    },
+    {
+      "test": "Date filter excludes invoice outside range",
+      "passed": true
+    },
+    {
+      "test": "Payment without CSRF denied",
+      "passed": true
+    },
+    {
+      "test": "Client cannot mark invoice paid",
+      "passed": true
+    },
+    {
+      "test": "Partial payment updates balance",
+      "passed": true
+    },
+    {
+      "test": "Partial payment visible to client",
+      "passed": true
+    },
+    {
+      "test": "Overpayment rejected",
+      "passed": true
+    },
+    {
+      "test": "Full payment clears balance",
+      "passed": true
+    },
+    {
+      "test": "Paid invoice retained in client history",
+      "passed": true
+    },
+    {
+      "test": "Mobile portal renders paid invoice",
+      "passed": true
+    },
+    {
+      "test": "Client portal has no fiscal emission form",
+      "passed": true
+    },
+    {
+      "test": "Mobile portal has no JavaScript exceptions",
+      "passed": true
+    }
+  ]
+}

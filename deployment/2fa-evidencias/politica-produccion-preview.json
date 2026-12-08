@@ -1,0 +1,20 @@
+{
+  "revision": "viora-2fa-obligatoria",
+  "trafico_publico": {
+    "viora-2fa-final": 100
+  },
+  "pruebas": {
+    "/healthz.php": 200,
+    "/login/login.php": 200,
+    "/login/registro.php": 200,
+    "/configuracion/seguridad.php": 302,
+    "/login/verificar_2fa.php": 302,
+    "/configuracion/usuarios.php": 302,
+    "/mantenimientos/catalogo.php": 302
+  },
+  "sesiones_compartidas": true,
+  "fiscal_bloqueado": true,
+  "identidad_principal": 1,
+  "secretos_reutilizados": true,
+  "utc": "2026-12-08T03:27:26.026031+00:00"
+}

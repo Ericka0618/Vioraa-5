@@ -1,0 +1,82 @@
+[
+  {
+    "revision_etiquetada": "qa-2fa-review",
+    "ruta": "/healthz.php",
+    "http": 200
+  },
+  {
+    "revision_etiquetada": "qa-2fa-review",
+    "ruta": "/login/login.php",
+    "http": 200
+  },
+  {
+    "revision_etiquetada": "qa-2fa-review",
+    "ruta": "/login/registro.php",
+    "http": 200
+  },
+  {
+    "revision_etiquetada": "qa-2fa-review",
+    "ruta": "/configuracion/seguridad.php",
+    "http": 302
+  },
+  {
+    "revision_etiquetada": "qa-2fa-review",
+    "ruta": "/login/verificar_2fa.php",
+    "http": 302
+  },
+  {
+    "revision_etiquetada": "qa-2fa-review",
+    "ruta": "/mantenimientos/catalogo.php",
+    "http": 302
+  },
+  {
+    "revision_etiquetada": "qa-2fa-review",
+    "ruta": "/conf/vendor/autoload.php",
+    "http": 403
+  },
+  {
+    "revision_etiquetada": "qa-2fa-review",
+    "prueba": "ID de sesi?n fabricado",
+    "http": 302
+  },
+  {
+    "revision_etiquetada": "qa-2fa-peer",
+    "ruta": "/healthz.php",
+    "http": 200
+  },
+  {
+    "revision_etiquetada": "qa-2fa-peer",
+    "ruta": "/login/login.php",
+    "http": 200
+  },
+  {
+    "revision_etiquetada": "qa-2fa-peer",
+    "ruta": "/login/registro.php",
+    "http": 200
+  },
+  {
+    "revision_etiquetada": "qa-2fa-peer",
+    "ruta": "/configuracion/seguridad.php",
+    "http": 302
+  },
+  {
+    "revision_etiquetada": "qa-2fa-peer",
+    "ruta": "/login/verificar_2fa.php",
+    "http": 302
+  },
+  {
+    "revision_etiquetada": "qa-2fa-peer",
+    "ruta": "/mantenimientos/catalogo.php",
+    "http": 302
+  },
+  {
+    "revision_etiquetada": "qa-2fa-peer",
+    "ruta": "/conf/vendor/autoload.php",
+    "http": 403
+  },
+  {
+    "revision_etiquetada": "qa-2fa-peer",
+    "prueba": "ID de sesi?n fabricado",
+    "http": 302
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "revision": "viora-2fa-gmail-preflight",
+  "imagen": "us-central1-docker.pkg.dev/viora-514300/viora/web@sha256:4645f5d267c57bc9ff8249c1f030ffd4a73ca37a1ff3a46464e9ba76da74dc7c",
+  "host": "smtp.gmail.com",
+  "puerto": 587,
+  "cifrado": "STARTTLS",
+  "versiones_habilitadas": {
+    "viora-smtp-user": [],
+    "viora-smtp-password": [],
+    "viora-2fa-key": [
+      "1"
+    ]
+  },
+  "trafico_publico": [
+    {
+      "revision": "viora-00036-hem",
+      "porcentaje": 100
+    }
+  ],
+  "migracion_aplicada": false,
+  "recepcion_qa_validada": false
+}

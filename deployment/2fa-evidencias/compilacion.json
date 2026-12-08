@@ -1,0 +1,9 @@
+{
+  "estado": "SUCCESS",
+  "id": "baafa116-c9e9-40a4-8964-329ae42ef536",
+  "url": "https://console.cloud.google.com/cloud-build/builds;region=us-central1/baafa116-c9e9-40a4-8964-329ae42ef536?project=1055595302579",
+  "imagen": "us-central1-docker.pkg.dev/viora-514300/viora/web:2fa-candidate-20261207-r2",
+  "digest": "sha256:bd0eb14ec2f645c46eddd47ef0bf9a03d802b8c5b104485b6cfe3973a6aff99b",
+  "verificaciones": ["Compilación", "Extensiones PHP", "Sintaxis PHP y Apache", "HTTP 200 de healthz", "Publicación de imagen en Artifact Registry"],
+  "publicada_en_cloud_run": false
+}

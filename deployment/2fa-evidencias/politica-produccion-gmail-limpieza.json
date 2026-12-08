@@ -1,0 +1,12 @@
+{
+  "Administrador": {
+    "id_temporal": 25,
+    "cuenta_desactivada": true,
+    "sesiones_revocadas": 1
+  },
+  "Cliente": {
+    "id_temporal": 26,
+    "cuenta_desactivada": true,
+    "sesiones_revocadas": 1
+  }
+}

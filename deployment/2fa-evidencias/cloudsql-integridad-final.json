@@ -1,0 +1,18 @@
+{
+  "tablas": {
+    "usuario_2fa": "InnoDB",
+    "usuario_2fa_desafio": "InnoDB",
+    "usuario_2fa_ip": "InnoDB",
+    "viora_runtime_sessions": "InnoDB"
+  },
+  "referencias": {
+    "usuario_2fa": "usuario",
+    "usuario_2fa_desafio": "usuario"
+  },
+  "cuentas_2fa_activas": 0,
+  "cuentas_de_vista_previa_activas_al_momento_de_la_consulta": 0,
+  "respaldo": {
+    "id": "1796692608544",
+    "estado": "SUCCESSFUL"
+  }
+}

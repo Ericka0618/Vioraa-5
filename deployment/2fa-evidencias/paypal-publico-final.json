@@ -1,0 +1,11 @@
+{
+  "revision": "viora-2fa-final",
+  "ambiente": "sandbox",
+  "verificaciones": {
+    "registro_real_con_cuenta_pendiente": true,
+    "plan_sandbox_activo": true,
+    "publico_rechazo_real_409_sin_pago": true,
+    "cuenta_permanece_pendiente_y_sin_pago": true
+  },
+  "utc": "2026-12-08T02:44:56.929666+00:00"
+}

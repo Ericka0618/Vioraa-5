@@ -1,0 +1,19 @@
+{
+  "ambiente": "sandbox",
+  "webhook_configurado": true,
+  "tipos": [
+    "BILLING.SUBSCRIPTION.ACTIVATED",
+    "BILLING.SUBSCRIPTION.CANCELLED",
+    "BILLING.SUBSCRIPTION.EXPIRED",
+    "BILLING.SUBSCRIPTION.PAYMENT.FAILED",
+    "BILLING.SUBSCRIPTION.SUSPENDED",
+    "PAYMENT.SALE.COMPLETED",
+    "PAYMENT.SALE.REFUNDED",
+    "PAYMENT.SALE.REVERSED"
+  ],
+  "reconciliador": "viora-paypal-reconcile",
+  "programador": "ENABLED",
+  "sandbox_suscripcion_historica_estado_actual": "CANCELLED",
+  "pruebas_historicas_aprobadas": 27,
+  "renovacion_programada_en_tiempo_real_confirmada": false
+}

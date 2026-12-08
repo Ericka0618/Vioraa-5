@@ -1,0 +1,51 @@
+{
+  "revision": "viora-2fa-final",
+  "reversion_compatible_2fa": "viora-2fa-gmail-candidate",
+  "trafico_publico": {
+    "viora-2fa-final": 100
+  },
+  "ecf_habilitado": false,
+  "pruebas_http": {
+    "/healthz.php": {
+      "http": 200,
+      "destino": null
+    },
+    "/login/login.php": {
+      "http": 200,
+      "destino": null
+    },
+    "/login/registro.php": {
+      "http": 200,
+      "destino": null
+    },
+    "/configuracion/seguridad.php": {
+      "http": 302,
+      "destino": "../login/login.php"
+    },
+    "/login/verificar_2fa.php": {
+      "http": 302,
+      "destino": "login.php"
+    },
+    "/mantenimientos/catalogo.php": {
+      "http": 302,
+      "destino": "../login/login.php"
+    },
+    "/configuracion/auditoria.php": {
+      "http": 302,
+      "destino": "../login/login.php"
+    },
+    "/configuracion/usuarios.php": {
+      "http": 302,
+      "destino": "../login/login.php"
+    },
+    "/configuracion/roles.php": {
+      "http": 302,
+      "destino": "../login/login.php"
+    },
+    "/conf/vendor/autoload.php": {
+      "http": 403,
+      "destino": null
+    }
+  },
+  "utc": "2026-12-08T02:42:58.598072+00:00"
+}

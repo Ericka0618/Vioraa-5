@@ -1,0 +1,17 @@
+{
+  "recepcion_verificada": true,
+  "roles": {
+    "Cliente": {
+      "activar_usado": 1,
+      "login_usado": 1,
+      "desactivar_usado": 1
+    },
+    "Administrador": {
+      "activar_usado": 1,
+      "login_usado": 1,
+      "desactivar_usado": 0
+    }
+  },
+  "base": "viora_audit_qa",
+  "comprobado_utc": "2026-12-08T02:09:23.310698+00:00"
+}

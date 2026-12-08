@@ -1,0 +1,9 @@
+{
+    "require": {
+        "phpmailer/phpmailer": "^7.0",
+        "ext-openssl": "*"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

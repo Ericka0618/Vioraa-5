@@ -1,0 +1,10 @@
+{
+  "principal_password_sin_codigo_y_acceso": true,
+  "correo_reservado_sin_envio_ni_acceso_directo": true,
+  "registro_real_y_suscripcion_pendiente": true,
+  "cinco_intentos_expiracion_y_acceso_directo_bloqueado": true,
+  "limite_de_principal_persistente_entre_sesiones": true,
+  "otro_admin_gmail_aceptado_desafio_5_minutos": true,
+  "cliente_gmail_aceptado_desafio_5_minutos": true,
+  "nuevo_gmail_aceptado_desafio_5_minutos": true
+}

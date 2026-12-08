@@ -1,0 +1,29 @@
+{
+  "validacion_completa": false,
+  "roles": {
+    "admin": [
+      "activar: Gmail aceptó el mensaje y VIORA mostró el desafío",
+      "activar: Gmail aceptó el mensaje y VIORA mostró el desafío",
+      "Recepción real y código de activación verificado",
+      "inicio: Gmail aceptó el mensaje y VIORA mostró el desafío",
+      "Inicio pendiente visible desde la segunda revisión",
+      "Cloud SQL confirma la recepción y el consumo del primer código de acceso",
+      "reanudacion: Gmail aceptó el mensaje y VIORA mostró el desafío"
+    ],
+    "cliente": [
+      "activar: Gmail aceptó el mensaje y VIORA mostró el desafío",
+      "Recepción real y código de activación verificado",
+      "inicio: Gmail aceptó el mensaje y VIORA mostró el desafío",
+      "Inicio pendiente visible desde la segunda revisión",
+      "Código de acceso recibido y validado en una segunda revisión",
+      "desactivar: Gmail aceptó el mensaje y VIORA mostró el desafío",
+      "Código de desactivación recibido y verificado",
+      "Sesión cerrada tras desactivar 2FA"
+    ]
+  },
+  "revisiones": [
+    "viora-audit-qa-qa-2fa-review-gmail",
+    "viora-audit-qa-qa-2fa-peer-gmail"
+  ],
+  "comprobado_utc": "2026-12-08T02:05:06.609658+00:00"
+}

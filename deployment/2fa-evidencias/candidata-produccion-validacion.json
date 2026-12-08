@@ -1,0 +1,27 @@
+{
+  "revision": "viora-2fa-gmail-candidate",
+  "pruebas": {
+    "Referencias de secretos y sesiones compartidas": true,
+    "Archivos de la revisión exacta y guardas anónimas": true,
+    "Administrador autenticado con 2FA inicialmente desactivada y cierre de sesión": {
+      "/login/principal.php": 200,
+      "/configuracion/seguridad.php": 200,
+      "/configuracion/auditoria.php": 200,
+      "/mantenimientos/reportes.php": 200,
+      "/mantenimientos/consulta_facturas.php": 200,
+      "/mantenimientos/consulta_cobros.php": 200,
+      "/mantenimientos/contratos.php": 200,
+      "/mantenimientos/solicitudes.php": 200
+    },
+    "Cliente autenticado con 2FA inicialmente desactivada y cierre de sesión": {
+      "/mantenimientos/catalogo.php": 200,
+      "/configuracion/seguridad.php": 200,
+      "/configuracion/auditoria.php": 403,
+      "/mantenimientos/administrar_solicitudes.php": 200,
+      "/mantenimientos/administrar_propiedad.php": 200,
+      "/mantenimientos/mis_facturas.php": 200,
+      "/mantenimientos/solicitar_reparacion.php": 200
+    },
+    "Vista previa retirada y tráfico conservado": true
+  }
+}

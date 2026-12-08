@@ -1,0 +1,14 @@
+{
+  "completa": false,
+  "utc": "2026-12-08T02:17:51.993105+00:00",
+  "roles": {
+    "Administrador": [
+      "Desactivada por defecto. Gmail aceptó el correo de activación"
+    ],
+    "Cliente": [
+      "Desactivada por defecto. Gmail aceptó el correo de activación",
+      "Activación con código real",
+      "Cinco intentos bloquearon el acceso desde la segunda revisión"
+    ]
+  }
+}

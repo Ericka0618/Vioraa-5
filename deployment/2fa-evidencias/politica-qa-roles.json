@@ -1,0 +1,42 @@
+{
+  "otro_admin": {
+    "gmail_acepto": true,
+    "codigo_controlado_aceptado": true,
+    "rutas": {
+      "/login/principal.php": 200,
+      "/configuracion/seguridad.php": 200,
+      "/configuracion/usuarios.php": 200
+    },
+    "cierre_de_sesion": true
+  },
+  "cliente": {
+    "gmail_acepto": true,
+    "codigo_controlado_aceptado": true,
+    "rutas": {
+      "/mantenimientos/catalogo.php": 200,
+      "/configuracion/seguridad.php": 200,
+      "/configuracion/usuarios.php": 403
+    },
+    "cierre_de_sesion": true
+  },
+  "nuevo": {
+    "gmail_acepto": true,
+    "codigo_controlado_aceptado": true,
+    "rutas": {
+      "/mantenimientos/catalogo.php": 200,
+      "/configuracion/seguridad.php": 200,
+      "/configuracion/usuarios.php": 403
+    },
+    "cierre_de_sesion": true
+  },
+  "invalido": {
+    "gmail_acepto": true,
+    "codigo_controlado_aceptado": true,
+    "rutas": {
+      "/mantenimientos/catalogo.php": 200,
+      "/configuracion/seguridad.php": 200,
+      "/configuracion/usuarios.php": 403
+    },
+    "cierre_de_sesion": true
+  }
+}

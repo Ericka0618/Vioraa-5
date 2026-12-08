@@ -1,0 +1,14 @@
+{
+  "Administrador": [
+    "El desafío real se bloqueó tras cinco intentos; la segunda revisión mantuvo acceso cerrado",
+    "Reenvío real de Gmail aceptado tras el bloqueo",
+    "Vencimiento real de cinco minutos rechazado y sesión previa cancelada",
+    "Cloud SQL conserva desafío bloqueado y desafío vencido sin consumo"
+  ],
+  "Cliente": [
+    "El desafío real se bloqueó tras cinco intentos; la segunda revisión mantuvo acceso cerrado",
+    "Reenvío real de Gmail aceptado tras el bloqueo",
+    "Vencimiento real de cinco minutos rechazado y sesión previa cancelada",
+    "Cloud SQL conserva desafío bloqueado y desafío vencido sin consumo"
+  ]
+}

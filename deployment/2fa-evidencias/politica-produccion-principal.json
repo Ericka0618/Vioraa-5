@@ -1,0 +1,25 @@
+{
+  "id": 1,
+  "url": "https://viora-1055595302579.us-central1.run.app",
+  "login_sin_desafio": true,
+  "seguridad_http": 200,
+  "desafios_login": 0,
+  "logout": true,
+  "modulos_http": {
+    "login/principal.php": 200,
+    "configuracion/usuarios.php": 200,
+    "configuracion/roles.php": 200,
+    "configuracion/auditoria.php": 200,
+    "mantenimientos/clientes.php": 200,
+    "mantenimientos/reportes.php": 200,
+    "mantenimientos/condominio.php": 200,
+    "mantenimientos/apartamento.php": 200,
+    "mantenimientos/solicitudes.php": 200,
+    "mantenimientos/contratos.php": 200,
+    "mantenimientos/reparaciones.php": 200,
+    "mantenimientos/consulta_facturas.php": 200,
+    "mantenimientos/consulta_cobros.php": 200,
+    "login/registro.php": 200,
+    "healthz.php": 200
+  }
+}
