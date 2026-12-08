@@ -1,31 +1,19 @@
+@import url('sistema-diseno.css');
+
 :root {
-
---fondo: #f4f5f7;
-
---panel: #ffffff;
-
---texto: #111827;
-
---tenue: #6b7280;
-
---borde: #e5e7eb;
-
---sombra: 0 4px 20px rgba(0, 0, 0, .04);
-
---lateral-fondo: #ffffff;
-
---lateral-texto: #374151;
-
---lateral-hover: #f3f4f6;
-
---lateral-activo: #0f291e;
-
---lateral-activo-texto: #ffffff;
-
---color-primario: #0f291e;
-
---verde-esmeralda: #10b981;
-
+    --fondo: var(--color-background);
+    --panel: var(--color-background-light);
+    --texto: var(--color-text);
+    --tenue: var(--color-text-light);
+    --borde: var(--color-border);
+    --sombra: var(--shadow-md);
+    --lateral-fondo: var(--color-background-light);
+    --lateral-texto: var(--color-text);
+    --lateral-hover: var(--color-background-alt);
+    --lateral-activo: var(--color-primary);
+    --lateral-activo-texto: white;
+    --color-primario: var(--color-primary);
+    --verde-esmeralda: var(--color-accent);
 }
 
 *, *::before, *::after {
@@ -68,7 +56,7 @@ min-height: 100vh;
 
 flex: 1;
 
-padding: 24px 32px;
+padding: 28px 36px;
 
 overflow-y: auto;
 
@@ -110,9 +98,9 @@ box-shadow: var(--sombra);
 
 margin: 0;
 
-font-size: 20px;
+font-size: 24px;
 
-font-weight: 800;
+font-weight: 700;
 
 color: var(--texto);
 
@@ -180,9 +168,9 @@ background: var(--panel);
 
 border: 1px solid var(--borde);
 
-border-radius: 16px;
+border-radius: 12px;
 
-padding: 22px;
+padding: 24px;
 
 box-shadow: var(--sombra);
 
@@ -218,7 +206,7 @@ background: var(--panel);
 
 border: 1px solid var(--borde);
 
-border-radius: 16px;
+border-radius: 12px;
 
 box-shadow: var(--sombra);
 
@@ -276,21 +264,23 @@ align-items: center;
 
 gap: 8px;
 
-padding: 10px 16px;
+padding: 11px 18px;
 
 border: 1px solid var(--borde);
 
-border-radius: 10px;
+border-radius: 8px;
 
 background: #ffffff;
 
 color: var(--texto);
 
-font-size: 13px;
+font-size: 14px;
+
+font-weight: 500;
 
 cursor: pointer;
 
-transition: background .2s, transform .2s;
+transition: all var(--transition-fast);
 
 }
 
@@ -336,19 +326,19 @@ text-align: left;
 
 .tabla thead th {
 
-padding: 14px 12px;
+padding: 16px 14px;
 
-background: #0F382B;
+background: var(--color-primario);
 
 color: #FFFFFF;
 
-font-size: 11px;
+font-size: 12px;
 
-font-weight: 700;
+font-weight: 600;
 
 text-transform: uppercase;
 
-letter-spacing: .4px;
+letter-spacing: 0.5px;
 
 white-space: nowrap;
 
@@ -356,13 +346,13 @@ white-space: nowrap;
 
 .tabla tbody td {
 
-padding: 15px 12px;
+padding: 16px 14px;
 
 border-bottom: 1px solid #edf0f2;
 
 color: #374151;
 
-font-size: 13px;
+font-size: 14px;
 
 vertical-align: middle;
 
@@ -570,11 +560,11 @@ max-height: 90vh;
 
 overflow-y: auto;
 
-background: #ffffff;
+background: var(--panel);
 
-border-radius: 14px;
+border-radius: 12px;
 
-box-shadow: 0 10px 25px rgba(0, 0, 0, .15);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
 
 }
 
@@ -658,9 +648,9 @@ grid-column: 1 / -1;
 
 .campo label {
 
-color: #4b5563;
+color: var(--texto);
 
-font-size: 12px;
+font-size: 13px;
 
 font-weight: 500;
 
@@ -674,25 +664,25 @@ font-weight: 500;
 
 width: 100%;
 
-padding: 8px 10px;
+padding: 10px 12px;
 
 box-sizing: border-box;
 
-border: 1px solid #d1d5db;
+border: 1px solid var(--borde);
 
 border-radius: 8px;
 
-background: #ffffff;
+background: var(--panel);
 
 color: var(--texto);
 
 font-family: inherit;
 
-font-size: 13px;
+font-size: 14px;
 
 outline: none;
 
-transition: border-color .2s, box-shadow .2s;
+transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
 
 }
 
@@ -702,9 +692,9 @@ transition: border-color .2s, box-shadow .2s;
 
 .campo textarea:focus {
 
-border-color: var(--verde-esmeralda);
+border-color: var(--color-primario);
 
-box-shadow: 0 0 0 3px rgba(16, 185, 129, .12);
+box-shadow: 0 0 0 3px rgba(15, 56, 43, 0.1);
 
 }
 
@@ -766,19 +756,19 @@ justify-content: center;
 
 gap: 8px;
 
-background-color: #103c2e;
+background-color: var(--color-primario);
 
 color: #ffffff;
 
-padding: 10px 16px;
+padding: 12px 18px;
 
 border: none;
 
-border-radius: 7px;
+border-radius: 8px;
 
 font-family: inherit;
 
-font-size: 13px;
+font-size: 14px;
 
 font-weight: 600;
 
@@ -786,17 +776,17 @@ cursor: pointer;
 
 white-space: nowrap;
 
-box-shadow: 0 2px 6px rgba(16, 60, 46, 0.15);
+box-shadow: 0 4px 12px rgba(15, 56, 43, 0.15);
 
-transition: all 0.2s ease;
+transition: all var(--transition-fast);
 
 }
 
 .btn-primario:hover {
 
-background-color: #1b5942;
+background-color: var(--color-primary-light);
 
-box-shadow: 0 4px 12px rgba(16, 60, 46, 0.20);
+box-shadow: 0 6px 20px rgba(15, 56, 43, 0.25);
 
 transform: translateY(-2px);
 
@@ -804,17 +794,19 @@ transform: translateY(-2px);
 
 .btn-primario:active {
 
-background-color: #0b2c21;
+background-color: var(--color-primary);
 
 transform: translateY(0);
+
+box-shadow: 0 2px 8px rgba(15, 56, 43, 0.15);
 
 }
 
 .btn-primario:focus-visible {
 
-outline: 3px solid #a7d9c2;
+outline: 3px solid rgba(15, 56, 43, 0.3);
 
-outline-offset: 3px;
+outline-offset: 2px;
 
 }
 
@@ -972,13 +964,13 @@ padding: 14px 16px;
 
 .barra-lateral .marca__nombre {
 
-    font-family: Georgia, serif;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-    font-size: 39px;
+    font-size: 36px;
 
-    font-weight: bold;
+    font-weight: 700;
 
-    letter-spacing: 3px;
+    letter-spacing: 2px;
 
     color: #FFFFFF;
 
@@ -1032,25 +1024,25 @@ padding: 14px 16px;
 
     gap: 12px;
 
-    min-height: 46px;
+    min-height: 44px;
 
-    padding: 12px 13px;
+    padding: 10px 13px;
 
     margin: 3px 0;
 
-    border-radius: 10px;
+    border-radius: 8px;
 
     text-decoration: none;
 
-    color: var(--viora-texto);
+    color: var(--lateral-texto);
 
-    font-size: 12px;
+    font-size: 13px;
 
-    font-weight: 600;
+    font-weight: 500;
 
     line-height: 1.4;
 
-    transition: background .2s ease, color .2s ease;
+    transition: all var(--transition-fast);
 
     box-sizing: border-box;
 

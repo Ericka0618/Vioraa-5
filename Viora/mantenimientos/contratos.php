@@ -65,8 +65,48 @@ $pendientes=$conexion->query($sql)->fetch_all(MYSQLI_ASSOC);
 $contratos=$conexion->query("SELECT ct.id_contratos,ct.numero_contrato,ct.fecha_inicio,ct.fecha_fin,ct.monto_alquiler,ct.monto_mantenimiento,ct.estado,ct.tipo_operacion,ct.archivo_contrato,p.nombres,p.apellidos,a.numero AS apartamento FROM contrato ct LEFT JOIN persona p ON p.id_personas=ct.persona_id JOIN apartamento a ON a.id_apartamentos=ct.apartamento_id ORDER BY ct.id_contratos DESC")->fetch_all(MYSQLI_ASSOC);
 ?>
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contratos | VIORA</title><link rel="stylesheet" href="../estilos/styleP.css?v=6"><style>
-.ct-panel{background:#fff;border:1px solid #e3ebe7;border-radius:14px;padding:22px;margin:18px 0}.ct-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.ct-field{display:flex;flex-direction:column;gap:6px}.ct-field input,.ct-field select,.ct-field textarea{padding:11px;border:1px solid #dce6e1;border-radius:8px;font:inherit;width:100%;box-sizing:border-box}.ct-field.full{grid-column:1/-1}.ct-note{font-size:13px;color:#64756f}.ct-error{color:#ae2929}.ct-ok{color:#176a44}.ct-tabla{overflow-x:auto}.ct-tabla table{width:100%;border-collapse:collapse}.ct-tabla th,.ct-tabla td{padding:12px;border-bottom:1px solid #e3ebe7;text-align:left}@media(max-width:650px){.ct-grid{grid-template-columns:1fr}}
-.ct-eye{display:inline-flex;align-items:center;gap:6px;color:#0c392b;font-weight:700;text-decoration:none;border:1px solid #c9ddd3;border-radius:8px;padding:7px 10px;white-space:nowrap}.ct-eye:hover{background:#eef8f2}</style></head><body><div class="diseño"><?php include 'menu_lateral.php'; ?><main class="contenido"><header class="contenido__superior"><h1 class="titulo">Mantenimiento de Contratos</h1><div class="filtros"><span class="filtro filtro--activo"><?=h($nombre)?></span><span class="filtro"><?=h($usuario)?></span><a href="../login/logout.php" class="filtro">Cerrar sesión</a></div></header>
+.ct-panel{background:#fff;border:1px solid #e3ebe7;border-radius:12px;padding:24px;margin:20px 0}
+
+.ct-panel h2{font-size:18px;font-weight:700;color:#1A1A1A;margin:0 0 12px}
+
+.ct-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+
+.ct-field{display:flex;flex-direction:column;gap:7px}
+
+.ct-field label{font-weight:600;font-size:13px;color:#1A1A1A}
+
+.ct-field input,.ct-field select,.ct-field textarea{padding:12px 14px;border:1px solid #d9e3df;border-radius:8px;font:inherit;font-size:14px;width:100%;box-sizing:border-box;background:#fff;color:#1A1A1A;transition:border-color 0.2s}
+
+.ct-field input:focus,.ct-field select:focus,.ct-field textarea:focus{outline:none;border-color:#0F382B;box-shadow:0 0 0 3px rgba(15,56,43,0.1)}
+
+.ct-field.full{grid-column:1/-1}
+
+.ct-note{font-size:13px;color:#64756f;line-height:1.6;margin:14px 0}
+
+.ct-error{color:#C0392B;font-weight:600;margin:12px 0;padding:12px 14px;background:#F8D7DA;border:1px solid #F5C6CB;border-radius:8px}
+
+.ct-ok{color:#155724;font-weight:600;margin:12px 0;padding:12px 14px;background:#D4EDDA;border:1px solid #C3E6CB;border-radius:8px}
+
+.ct-tabla{overflow-x:auto;margin:20px 0}
+
+.ct-tabla table{width:100%;border-collapse:collapse;border:1px solid #e3ebe7;border-radius:8px;overflow:hidden}
+
+.ct-tabla thead{background:#0F382B;color:white}
+
+.ct-tabla th,.ct-tabla td{padding:14px 16px;text-align:left;border-bottom:1px solid #e3ebe7;font-size:13px}
+
+.ct-tabla tbody tr:last-child td{border-bottom:none}
+
+.ct-tabla tbody tr:hover{background:#f8fafb}
+
+.ct-tabla th{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:0.5px}
+
+@media(max-width:650px){.ct-grid{grid-template-columns:1fr}}
+
+.ct-eye{display:inline-flex;align-items:center;gap:6px;color:#0F382B;font-weight:700;text-decoration:none;border:1px solid #d9e3df;border-radius:8px;padding:8px 12px;white-space:nowrap;font-size:12px;transition:all 0.2s}
+
+.ct-eye:hover{background:#f8fafb;border-color:#0F382B;box-shadow:0 2px 6px rgba(15,56,43,0.1)}
+</style></head><body><div class="diseño"><?php include 'menu_lateral.php'; ?><main class="contenido"><header class="contenido__superior"><h1 class="titulo">Mantenimiento de Contratos</h1><div class="filtros"><span class="filtro filtro--activo"><?=h($nombre)?></span><span class="filtro"><?=h($usuario)?></span><a href="../login/logout.php" class="filtro">Cerrar sesión</a></div></header>
 <section class="ct-panel"><h2>Crear contrato desde solicitud aprobada</h2><p class="ct-note">Solo aparecen solicitudes aprobadas que todavía no tienen contrato. Adjunta la copia firmada en PDF (máximo 5 MB).</p>
 <?php if(isset($_GET['creado'])): ?><p class="ct-ok">Contrato registrado correctamente.</p><?php endif; ?><?php if($error): ?><p class="ct-error"><?=h($error)?></p><?php endif; ?>
 <?php if(!$pendientes): ?><p>No hay solicitudes aprobadas pendientes de contrato.</p><?php else: ?>
