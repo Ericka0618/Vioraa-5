@@ -2,6 +2,9 @@
 if (is_readable('/etc/viora/bootstrap.php')) {
     require_once '/etc/viora/bootstrap.php';
 }
+// Cargar variables de .env si existe (desarrollo local)
+require_once __DIR__ . '/env_loader.php';
+
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
 require_once __DIR__ . '/auditoria.php';
 
