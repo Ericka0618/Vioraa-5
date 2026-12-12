@@ -68,15 +68,28 @@ try {
     $fecha = trim($input['fecha'] ?? '');
     $conceptos = $input['conceptos'] ?? [];
     $observaciones = trim($input['observaciones'] ?? '');
-    $rncComprador = ecf_rnc_normalizar($input['rnc_comprador'] ?? null);
+
+    // Importar validaciones mejoradas de E31/E32
+    require_once __DIR__ . '/ecf_e31_e32_mejorado.php';
+
+    $rncComprador = trim($input['rnc_comprador'] ?? '');
     $razonComprador = trim((string)($input['razon_social_comprador'] ?? ''));
 
-    if ($rncComprador === null) {
+    // Validar con nuevas funciones mejoradas
+    if ($rncComprador !== '') {
+        $valRnc = ecf_validar_rnc_dgii($rncComprador);
+        if (!$valRnc['valido']) {
+            throw new Exception($valRnc['error']);
+        }
+        $rncComprador = $valRnc['rnc'];
+
+        $valRazon = ecf_validar_razon_social($razonComprador);
+        if (!$valRazon['valido']) {
+            throw new Exception($valRazon['error']);
+        }
+        $razonComprador = $valRazon['razonSocial'];
+    } else {
         $razonComprador = null;
-    } elseif ($razonComprador === '') {
-        throw new Exception('La razón social del comprador es obligatoria cuando se indica el RNC');
-    } elseif (mb_strlen($razonComprador) > 150) {
-        throw new Exception('La razón social del comprador no puede tener más de 150 caracteres');
     }
 
     if ($contratoId <= 0) {

@@ -320,6 +320,23 @@ body {
         width: 100%;
     }
 }
+
+/* Validación E31/E32 en tiempo real */
+.validacion-info {
+    font-size: 12px;
+    margin-top: 4px;
+    min-height: 18px;
+    font-weight: 500;
+}
+
+.validacion-info.validacion-error {
+    color: #d32f2f;
+}
+
+.validacion-info.validacion-exito {
+    color: #388e3c;
+}
+
 </style>
 </head>
 
@@ -606,6 +623,7 @@ include __DIR__ . '/menu_lateral.php';
                     maxlength="13"
                     inputmode="numeric"
                     placeholder="Ej. 101234567 o 00112345678">
+                <div id="info-rnc-comprador" class="validacion-info"></div>
             </div>
             <div class="grupo">
                 <label for="razon_social_comprador">Razón social</label>
@@ -614,10 +632,14 @@ include __DIR__ . '/menu_lateral.php';
                     id="razon_social_comprador"
                     maxlength="150"
                     placeholder="Nombre fiscal del comprador">
+                <div id="info-razon-comprador" class="validacion-info"></div>
             </div>
             <small>
-                Si se indica el RNC, la factura se emitirá como
-                E31 (Crédito Fiscal) y la razón social es obligatoria.
+                <strong>E31 (Crédito Fiscal):</strong> Si se indica el RNC, la factura se emitirá como
+                E31 y la razón social es obligatoria. Requiere RNC válido (9 u 11 dígitos) y razón social de 3-150 caracteres.
+            </small>
+            <small style="display: block; margin-top: 8px;">
+                <strong>E32 (Factura de Consumo):</strong> Sin RNC, la factura será E32. Válida para consumidor final.
             </small>
         </div>
 

@@ -720,6 +720,89 @@ document.addEventListener('DOMContentLoaded', () => {
         guardarFactura
     );
 
+    // Validación RNC en tiempo real
+    if ($('rnc_comprador')) {
+        $('rnc_comprador').addEventListener('blur', validarRncComprador);
+    }
+
+    if ($('razon_social_comprador')) {
+        $('razon_social_comprador').addEventListener('blur', validarRazonSocial);
+    }
+
     // Estado inicial
     limpiarPropiedad();
 });
+
+// ================================================
+// VALIDACIONES E31/E32 EN TIEMPO REAL
+// ================================================
+
+function validarRncComprador() {
+    const rnc = $('rnc_comprador').value.trim();
+    const info = $('info-rnc-comprador');
+
+    if (!info) return;
+
+    if (rnc === '') {
+        info.textContent = '';
+        return;
+    }
+
+    const rncLimpio = rnc.replace(/[-\s]/g, '');
+
+    if (!/^\d+$/.test(rncLimpio)) {
+        info.textContent = '❌ RNC: Solo números';
+        info.className = 'validacion-error';
+        return;
+    }
+
+    if (![9, 11].includes(rncLimpio.length)) {
+        info.textContent = `❌ RNC: Debe tener 9 u 11 dígitos (tienes ${rncLimpio.length})`;
+        info.className = 'validacion-error';
+        return;
+    }
+
+    if (/^0+$/.test(rncLimpio)) {
+        info.textContent = '❌ RNC: No puede ser todos ceros';
+        info.className = 'validacion-error';
+        return;
+    }
+
+    const tipo = rncLimpio.length === 9 ? 'Cédula' : 'RNC Empresa';
+    info.textContent = `✓ RNC válido (${tipo}) - Factura será E31 (Crédito Fiscal)`;
+    info.className = 'validacion-exito';
+}
+
+function validarRazonSocial() {
+    const razon = $('razon_social_comprador').value.trim();
+    const info = $('info-razon-comprador');
+
+    if (!info) return;
+
+    if (razon === '') {
+        info.textContent = '';
+        return;
+    }
+
+    if (razon.length < 3) {
+        info.textContent = '❌ Razón social: Mínimo 3 caracteres';
+        info.className = 'validacion-error';
+        return;
+    }
+
+    if (razon.length > 150) {
+        info.textContent = `❌ Razón social: Máximo 150 caracteres (tienes ${razon.length})`;
+        info.className = 'validacion-error';
+        return;
+    }
+
+    const valida = /^[a-záéíóúñA-ZÁÉÍÓÚÑ0-9\s\.\,\-\(\)\/\&]+$/u.test(razon);
+    if (!valida) {
+        info.textContent = '❌ Razón social: Contiene caracteres inválidos';
+        info.className = 'validacion-error';
+        return;
+    }
+
+    info.textContent = '✓ Razón social válida';
+    info.className = 'validacion-exito';
+}
